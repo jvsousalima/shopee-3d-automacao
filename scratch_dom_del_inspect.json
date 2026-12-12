@@ -1,0 +1,131 @@
+{
+  "imgDom": {
+    "mgrCls": "image-manager-wrapper negative-margin-bottom",
+    "tiles": [
+      {
+        "cls": "can-drag shopee-image-manager__itembox",
+        "html": "<div data-v-c778e01b=\"\" class=\"can-drag shopee-image-manager__itembox\" data-draggable=\"true\" style=\"width: 80px; max-width: 80px; height: 80px; max-height: 80px;\"><div data-v-558570d9=\"\" data-v-c778e01b=\"\" class=\"popover-wrap field-disabled-tips\"><div data-v-c778e01b=\"\" class=\"shopee-image-manager__content content-fill\"><img data-v-c778e01b=\"\" src=\"https://down-br.img.susercontent.com/br-11134207-820l8-mvi7mg1sef4151\" class=\"shopee-image-manager__image\"><div data-v-c778e01b=\"\" class=\"shopee-image-manager__tools\" style=\"\"><span data-v-c778e01b=\"\" class=\"shopee-image-manager__icon shopee-image-manager__icon--crop\"><i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 32 32\" xml:space=\"preserve\"><path d=\"M29.9,26.2h-2.8V7.9l3.2-3.2c0.4-0.4,0.4-1,0-1.4s-1-0.4-1.4,"
+      },
+      {
+        "cls": "can-drag shopee-image-manager__itembox",
+        "html": "<div data-v-c778e01b=\"\" class=\"can-drag shopee-image-manager__itembox\" data-draggable=\"true\" style=\"width: 80px; max-width: 80px; height: 80px; max-height: 80px;\"><div data-v-558570d9=\"\" data-v-c778e01b=\"\" class=\"popover-wrap field-disabled-tips\"><div data-v-c778e01b=\"\" class=\"shopee-image-manager__content content-fill\"><img data-v-c778e01b=\"\" src=\"https://down-br.img.susercontent.com/br-11134207-820m1-mvivo01tl9fl94\" class=\"shopee-image-manager__image\"><div data-v-c778e01b=\"\" class=\"shopee-image-manager__tools\" style=\"display: none;\"><span data-v-c778e01b=\"\" class=\"shopee-image-manager__icon shopee-image-manager__icon--crop\"><i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 32 32\" xml:space=\"preserve\"><path d=\"M29.9,26.2h-2.8V7.9l3.2-3.2c0.4-0.4,0.4-1,0-1"
+      },
+      {
+        "cls": "can-drag shopee-image-manager__itembox",
+        "html": "<div data-v-c778e01b=\"\" class=\"can-drag shopee-image-manager__itembox\" data-draggable=\"true\" style=\"width: 80px; max-width: 80px; height: 80px; max-height: 80px;\"><div data-v-558570d9=\"\" data-v-c778e01b=\"\" class=\"popover-wrap field-disabled-tips\"><div data-v-c778e01b=\"\" class=\"shopee-image-manager__content content-fill\"><img data-v-c778e01b=\"\" src=\"https://down-br.img.susercontent.com/br-11134207-820ln-mvivo023xhxeac\" class=\"shopee-image-manager__image\"><div data-v-c778e01b=\"\" class=\"shopee-image-manager__tools\" style=\"display: none;\"><span data-v-c778e01b=\"\" class=\"shopee-image-manager__icon shopee-image-manager__icon--crop\"><i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 32 32\" xml:space=\"preserve\"><path d=\"M29.9,26.2h-2.8V7.9l3.2-3.2c0.4-0.4,0.4-1,0-1"
+      }
+    ],
+    "allDel": [
+      {
+        "tag": "I",
+        "cls": "eds-icon",
+        "aria": null,
+        "outer": "<i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 32 32\" xml:space"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "shopee-image-manager__icon shopee-image-manager__icon--delete",
+        "aria": null,
+        "outer": "<span data-v-c778e01b=\"\" class=\"shopee-image-manager__icon shopee-image-manager__icon--delete\"><i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg viewBox=\"0 0 16 16\" version=\"1.1\" xmlns=\"h"
+      },
+      {
+        "tag": "I",
+        "cls": "eds-icon",
+        "aria": null,
+        "outer": "<i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg viewBox=\"0 0 16 16\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><g stroke-width=\"1\" fill-"
+      },
+      {
+        "tag": "I",
+        "cls": "eds-icon",
+        "aria": null,
+        "outer": "<i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 32 32\" xml:space"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "shopee-image-manager__icon shopee-image-manager__icon--delete",
+        "aria": null,
+        "outer": "<span data-v-c778e01b=\"\" class=\"shopee-image-manager__icon shopee-image-manager__icon--delete\"><i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg viewBox=\"0 0 16 16\" version=\"1.1\" xmlns=\"h"
+      },
+      {
+        "tag": "I",
+        "cls": "eds-icon",
+        "aria": null,
+        "outer": "<i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg viewBox=\"0 0 16 16\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><g stroke-width=\"1\" fill-"
+      },
+      {
+        "tag": "I",
+        "cls": "eds-icon",
+        "aria": null,
+        "outer": "<i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 32 32\" xml:space"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "shopee-image-manager__icon shopee-image-manager__icon--delete",
+        "aria": null,
+        "outer": "<span data-v-c778e01b=\"\" class=\"shopee-image-manager__icon shopee-image-manager__icon--delete\"><i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg viewBox=\"0 0 16 16\" version=\"1.1\" xmlns=\"h"
+      },
+      {
+        "tag": "I",
+        "cls": "eds-icon",
+        "aria": null,
+        "outer": "<i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg viewBox=\"0 0 16 16\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><g stroke-width=\"1\" fill-"
+      },
+      {
+        "tag": "I",
+        "cls": "eds-icon",
+        "aria": null,
+        "outer": "<i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 32 32\" xml:space"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "shopee-image-manager__icon shopee-image-manager__icon--delete",
+        "aria": null,
+        "outer": "<span data-v-c778e01b=\"\" class=\"shopee-image-manager__icon shopee-image-manager__icon--delete\"><i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg viewBox=\"0 0 16 16\" version=\"1.1\" xmlns=\"h"
+      },
+      {
+        "tag": "I",
+        "cls": "eds-icon",
+        "aria": null,
+        "outer": "<i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg viewBox=\"0 0 16 16\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><g stroke-width=\"1\" fill-"
+      },
+      {
+        "tag": "I",
+        "cls": "eds-icon",
+        "aria": null,
+        "outer": "<i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 32 32\" xml:space"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "shopee-image-manager__icon shopee-image-manager__icon--delete",
+        "aria": null,
+        "outer": "<span data-v-c778e01b=\"\" class=\"shopee-image-manager__icon shopee-image-manager__icon--delete\"><i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg viewBox=\"0 0 16 16\" version=\"1.1\" xmlns=\"h"
+      },
+      {
+        "tag": "I",
+        "cls": "eds-icon",
+        "aria": null,
+        "outer": "<i data-v-ef5019c0=\"\" data-v-c778e01b=\"\" class=\"eds-icon\"><svg viewBox=\"0 0 16 16\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><g stroke-width=\"1\" fill-"
+      }
+    ]
+  },
+  "vidDom": {
+    "vidSecHtml": "<div data-v-16239044=\"\" class=\"edit-label edit-title\"><div data-v-16239044=\"\">Vídeo do Produto</div></div><div data-v-16239044=\"\" class=\"edit-main\"><div data-v-16239044=\"\" class=\"video-main\"><div data-v-16239044=\"\" class=\"video-manager\"><div data-v-558570d9=\"\" data-v-16239044=\"\" class=\"popover-wrap field-disabled-tips\"><div data-v-16239044=\"\" class=\"main\"><div data-v-16239044=\"\"><div data-v-16239044=\"\" class=\"video-container shopee-file-upload pic\"><img data-v-16239044=\"\" src=\"https://down-br.img.susercontent.com/file/br-11110105-6v7p0-mvivyvjj4utf6d_cover\"><div data-v-16239044=\"\" class=\"video-duration\">00:14</div><div data-v-16239044=\"\" class=\"action-tools\" style=\"display: none;\"><span data-v-16239044=\"\" class=\"action-tools-icon\"><i data-v-ef5019c0=\"\" data-v-16239044=\"\" class=\"eds-icon\"><svg viewBox=\"0 0 1024 1024\"><path d=\"M512 844c-51.5 0-102.7-7.7-152.2-22.8-47.9-14.6-94.2-36.3-137.7-64.4C137.3 702.1 63.6 622.9 9.2 527.9L.1 512l9.1-15.9c54.4-95 128-174.2 212.9-228.9 43.5-28.1 89.8-49.7 137.7-64.4C409.3 187.7 460.5 180 512 180s102.7 7.7 152.2 22.8c47.9 14.6 94.2 36.3 137.7 64.4 84.9 54.8 158.5 133.9 212.9 228.9l9.1 15.9-9.1 15.9c-54.4 95-128 174.2-212.9 228.9-43.5 28.1-89.8 49.7-137.7 64.4C614.7 836.3 563.5 844 512 844zM74.2 512c48.2 79.1 111.1 144.9 182.6 191.1 38.5 24.9 79.5 44 121.7 57 43.4 13.3 88.3 20 133.5 20s90.1-6.7 133.5-20c42.2-12.9 83.2-32.1 121.7-57 71.5-46.2 134.4-112 182.6-191.1-48.2-79.1-111.1-144.9-182.6-191.1-38.5-24.9-79.5-44-121.7-57-43.4-13.3-88.3-20-13",
+    "alerts": [
+      "Home",
+      "Meus produtos",
+      "Detalhes do produto",
+      "Acesso rápido",
+      "Centro de Educação",
+      "jv_sousa_jp",
+      "Account",
+      "jv_sousa_jpPerfil da lojaConfigurações da lojaPortuguêsPortuguêsEnglish简体中文Sair",
+      "*\nDe capa",
+      "Adicionar Imagem (9/9)",
+      "Diminuir",
+      "Aumentar",
+      "Girar 90 ° para a direita",
+      "Flip horizontal",
+      "Flip vertical"
+    ]
+  }
+}

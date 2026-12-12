@@ -1,0 +1,124 @@
+{
+  "deactivated": [
+    {
+      "id": "58264155508",
+      "ok": true,
+      "afterUrl": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time"
+    },
+    {
+      "id": "23199649611",
+      "ok": true,
+      "afterUrl": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time"
+    },
+    {
+      "id": "22999560019",
+      "ok": true,
+      "afterUrl": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time"
+    },
+    {
+      "id": "58262209381",
+      "ok": true,
+      "afterUrl": "https://seller.shopee.com.br/portal/product/58262209381"
+    }
+  ],
+  "fixed10": [
+    {
+      "id": "58223037985",
+      "beforeCount": 9,
+      "afterDelCount": 1,
+      "uploadedCount": 6,
+      "expected": 5,
+      "url": "https://seller.shopee.com.br/portal/product/58223037985"
+    },
+    {
+      "id": "58223038764",
+      "beforeCount": 10,
+      "afterDelCount": 1,
+      "uploadedCount": 6,
+      "expected": 5,
+      "url": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time"
+    },
+    {
+      "id": "58273049164",
+      "beforeCount": 10,
+      "afterDelCount": 1,
+      "uploadedCount": 6,
+      "expected": 5,
+      "url": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time"
+    },
+    {
+      "id": "58273049305",
+      "beforeCount": 10,
+      "afterDelCount": 1,
+      "uploadedCount": 6,
+      "expected": 5,
+      "url": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time"
+    },
+    {
+      "id": "58273049979",
+      "beforeCount": 7,
+      "afterDelCount": 1,
+      "uploadedCount": 6,
+      "expected": 5,
+      "url": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time"
+    },
+    {
+      "id": "58273051888",
+      "beforeCount": 10,
+      "afterDelCount": 1,
+      "uploadedCount": 6,
+      "expected": 5,
+      "url": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time"
+    },
+    {
+      "id": "58273052254",
+      "beforeCount": 9,
+      "afterDelCount": 1,
+      "uploadedCount": 6,
+      "expected": 5,
+      "url": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time"
+    },
+    {
+      "id": "58273052749",
+      "beforeCount": 10,
+      "afterDelCount": 1,
+      "uploadedCount": 6,
+      "expected": 5,
+      "url": "https://seller.shopee.com.br/portal/product/58273052749"
+    },
+    {
+      "id": "58273053247",
+      "beforeCount": 10,
+      "afterDelCount": 1,
+      "uploadedCount": 6,
+      "expected": 5,
+      "url": "https://seller.shopee.com.br/portal/product/58273053247"
+    },
+    {
+      "id": "58273060143",
+      "beforeCount": 7,
+      "afterDelCount": 1,
+      "uploadedCount": 6,
+      "expected": 5,
+      "url": "https://seller.shopee.com.br/portal/product/58273060143"
+    }
+  ],
+  "vid3Check": [
+    {
+      "id": "58222859026",
+      "hasVideoContainer": true,
+      "duration": "00:14"
+    },
+    {
+      "id": "58272785831",
+      "hasVideoContainer": true,
+      "duration": "00:14"
+    },
+    {
+      "id": "58272891165",
+      "hasVideoContainer": true,
+      "duration": "00:14"
+    }
+  ],
+  "needOptimizedHeader": "Home\nMeus produtos\njv_sousa_jp\nPedido\nMeus Pedidos\nEnvio em massa\nCentro de Transferência\nRetornos e Pedidos cancelados\nConfigurações de Envio\nProduto\nProdutos\n+ Novo Produto\nProduto Padronizado Shopee\nOtimizador de IA\nCentral de Marketing\nCentral de Marketing\nMelhor Oferta\nShopee Ads\nAnúncios de tráfego externo\nLive & Video\nDesconto\nOferta Relâmpago da Loja\nCupons\nCampanha\nAtendimento ao Cliente\nGestão de chat\nGerenciamento de Revisões\nFinanças\nMinha Renda\nSaldo da Carteira\nContas Bancárias\nDados\nInformações Gerenciais\nDesempenho da Conta\nLoja\nPerfil da loja\nDecoração da Loja\nConfigurações da loja\nGestão de Contestação\nMeus produtos\nFerramentas de Produto\nAções em Massa\nAdicionar Produto\nTodos\nAtivo(64)\nViolação(0)\nSob Análise da Shopee(0)\nNão publicado(11)\nTodos\nRepor (1)\nPara revisar os detalhes da Listagem (10)\nFiltrar Problemas\t\nValor Errado (0)\nImagem (5)\nFalta de informações chave (5)\nOutros (0)\nCategoria\nAplicar\nRedefinir\n10 Produtos\nProduto(s)\n\t\nValor Errado\n\t\nProblemas de imagem\n\t\nFalta de informações chave\n\t\nOutros Problemas\nAção\n\nEstátua da Familia Sagrada 3D Decorativa para Igreja e Lar\n\nSKU principal: -\nID do Item: 58214154737\n\t\n-\n\t\n-\n\t\nEnviar vídeo\n\t\n-\n\n\n\nBusto Goku "
+}

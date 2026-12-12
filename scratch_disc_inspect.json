@@ -1,0 +1,133 @@
+{
+  "info60143": {
+    "url": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time",
+    "imgsCount": 0,
+    "imgs": [],
+    "errs": [
+      "Inativo"
+    ],
+    "bodyHead": "Home\nMeus produtos\njv_sousa_jp\nPedido\nMeus Pedidos\nEnvio em massa\nCentro de Transferência\nRetornos e Pedidos cancelados\nConfigurações de Envio\nProduto\nProdutos\n+ Novo Produto\nProduto Padronizado Shopee\nOtimizador de IA\nCentral de Marketing\nCentral de Marketing\nMelhor Oferta\nShopee Ads\nAnúncios de tráfego externo\nLive & Video\nDesconto\nOferta Relâmpago da Loja\nCupons\nCampanha\nAtendimento ao Cliente\nGestão de chat\nGerenciamento de Revisões\nFinanças\nMinha Renda\nSaldo da Carteira\nContas Bancárias\nDados\nInformações Gerenciais\nDesempenho da Conta\nLoja\nPerfil da loja\nDecoração da Loja\nConfigurações da"
+  },
+  "allPromoRows": [
+    "Todas Tipo da promoção Produtos Período Ações",
+    "Expirado Mega Saldao 3D Natal GTA6 Anime Novembro Minha Promoção +36 13/11/2026 23:30 - 14/11/2026 00:30 Detalhes Duplicar Dados",
+    "Em andamento Super Oferta 3D Novembro Minha Promoção +5 13/11/2026 22:00 - 30/11/2026 23:00 Editar Duplicar Compartilhar Mais",
+    "Expirado promoção do recomeço de uma nova era Minha Promoção 26/07/2026 01:00 - 26/07/2026 02:00 Detalhes Duplicar Dados"
+  ],
+  "createFormHtml": {
+    "periodOuter": "<div data-v-4a5751d9=\"\" data-v-b1b15bee=\"\" class=\"discount-info card-style\"><div data-v-4a5751d9=\"\" class=\"discount-info-header\"><div data-v-4a5751d9=\"\" class=\"card-title basic-into-title\"> Informações Básicas </div><!----><!----><div data-v-4a5751d9=\"\" class=\"spacer\"></div><!----></div><div data-v-4a5751d9=\"\" class=\"discount-info-content\"><form data-v-570ac18a=\"\" data-v-4a5751d9=\"\" autocomplete=\"off\" class=\"eds-form detail-form eds-form--label-right\"><div data-v-5411d87a=\"\" data-v-4a5751d9=\"\" class=\"eds-form-item\" data-v-570ac18a=\"\"><label data-v-5411d87a=\"\" for=\"title\" class=\"eds-form-item__label\"><!----><div data-v-4a5751d9=\"\" data-v-5411d87a=\"\" style=\"width: 241px;\"> Nome da Promoção de Desconto </div></label><div data-v-5411d87a=\"\" class=\"eds-form-item__control\"><div data-v-5411d87a=\"\" class=\"eds-form-item__content\"><div data-v-7fcfdf7e=\"\" data-v-4a5751d9=\"\" class=\"eds-input\" data-v-5411d87a=\"\"><div data-v-7fcfdf7e=\"\" class=\"eds-input__inner eds-input__inner--normal\"><!----><input data-v-7fcfdf7e=\"\" type=\"text\" placeholder=\" \" resize=\"vertical\" rows=\"2\" minrows=\"2\" maxlength=\"150\" restrictiontype=\"input\" showwordlimit=\"true\" max=\"Infinity\" min=\"-Infinity\" class=\"eds-input__inp",
+    "dateBtns": [
+      {
+        "cls": "date-range-tips",
+        "tag": "DIV",
+        "txt": "14/11/2026 10:30 14/11/2026 11:30 O período da promoção deve ser inferior a 180 "
+      },
+      {
+        "cls": "date-range-picker-container",
+        "tag": "DIV",
+        "txt": "14/11/2026 10:30 14/11/2026 11:30 O período da promoção deve ser inferior a 180 "
+      },
+      {
+        "cls": "date-range-picker",
+        "tag": "DIV",
+        "txt": "14/11/2026 10:30 14/11/2026 11:30"
+      },
+      {
+        "cls": "picker-item start-picker",
+        "tag": "DIV",
+        "txt": "14/11/2026 10:30"
+      },
+      {
+        "cls": "eds-date-picker",
+        "tag": "DIV",
+        "txt": "14/11/2026 10:30"
+      },
+      {
+        "cls": "eds-date-picker__input",
+        "tag": "DIV",
+        "txt": "14/11/2026 10:30"
+      },
+      {
+        "cls": "eds-popper eds-date-picker__picker",
+        "tag": "DIV",
+        "txt": "Novembro20262020 – 2029DomSegTerQuarQuiSexSab12345678910111213141516171819202122"
+      },
+      {
+        "cls": "eds-date-picker-panel",
+        "tag": "DIV",
+        "txt": "Novembro20262020 – 2029DomSegTerQuarQuiSexSab12345678910111213141516171819202122"
+      },
+      {
+        "cls": "eds-date-picker-panel__body",
+        "tag": "DIV",
+        "txt": "Novembro20262020 – 2029DomSegTerQuarQuiSexSab12345678910111213141516171819202122"
+      },
+      {
+        "cls": "eds-date-picker-panel__date",
+        "tag": "DIV",
+        "txt": "Novembro20262020 – 2029DomSegTerQuarQuiSexSab12345678910111213141516171819202122"
+      },
+      {
+        "cls": "eds-picker-header",
+        "tag": "DIV",
+        "txt": "Novembro20262020 – 2029"
+      },
+      {
+        "cls": "eds-icon eds-picker-header__icon eds-picker-header__prev",
+        "tag": "I",
+        "txt": ""
+      },
+      {
+        "cls": "eds-icon eds-picker-header__icon eds-picker-header__prev",
+        "tag": "I",
+        "txt": ""
+      },
+      {
+        "cls": "eds-picker-header__label clickable",
+        "tag": "SPAN",
+        "txt": "Novembro"
+      },
+      {
+        "cls": "eds-picker-header__label clickable",
+        "tag": "SPAN",
+        "txt": "2026"
+      },
+      {
+        "cls": "eds-picker-header__label",
+        "tag": "SPAN",
+        "txt": "2020 – 2029"
+      },
+      {
+        "cls": "eds-icon eds-picker-header__icon eds-picker-header__next",
+        "tag": "I",
+        "txt": ""
+      },
+      {
+        "cls": "eds-icon eds-picker-header__icon eds-picker-header__next",
+        "tag": "I",
+        "txt": ""
+      },
+      {
+        "cls": "eds-date-table",
+        "tag": "DIV",
+        "txt": "DomSegTerQuarQuiSexSab12345678910111213141516171819202122232425262728293012345"
+      },
+      {
+        "cls": "eds-date-table__header",
+        "tag": "DIV",
+        "txt": "DomSegTerQuarQuiSexSab"
+      }
+    ],
+    "btns": [
+      "Confirmar",
+      "Confirmar",
+      "Adicionar Produtos",
+      "Cancelar",
+      "Confirmar",
+      "Ver Detalhes",
+      "Voltar para a Todas as Promoções",
+      "Fechar",
+      "Copiar"
+    ]
+  }
+}

@@ -1,0 +1,903 @@
+{
+  "58222862980": {
+    "id": "58222862980",
+    "ok": true,
+    "actions": [
+      "fotos=8",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=6",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58272891436": {
+    "id": "58272891436",
+    "ok": true,
+    "actions": [
+      "fotos=7",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=8",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58222862576": {
+    "id": "58222862576",
+    "ok": true,
+    "actions": [
+      "fotos=8",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=7",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "23595385967": {
+    "id": "23595385967",
+    "ok": true,
+    "actions": [
+      "fotos=8",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=5",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "22099916327": {
+    "id": "22099916327",
+    "ok": true,
+    "actions": [
+      "fotos=7",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=3",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58222862221": {
+    "id": "58222862221",
+    "ok": true,
+    "actions": [
+      "fotos=7",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=3",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58273056392": {
+    "id": "58273056392",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=7",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58273052953": {
+    "id": "58273052953",
+    "ok": true,
+    "actions": [
+      "titulo->Suportes Ponta Varão Cortina e Persiana Fixaç",
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=7",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58273052759": {
+    "id": "58273052759",
+    "ok": true,
+    "actions": [
+      "titulo->Organizadores de Cabos USB Fixador Mesa Pared",
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=6",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58273060322": {
+    "id": "58273060322",
+    "ok": true,
+    "actions": [
+      "titulo->Presilha Cabelo e Pingente Maomao Cosplay Diá",
+      "fotos=5",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58273056602": {
+    "id": "58273056602",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=5",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58273060243": {
+    "id": "58273060243",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=2",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58273056420": {
+    "id": "58273056420",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58223038853": {
+    "id": "58223038853",
+    "ok": true,
+    "actions": [
+      "titulo->Travas Puxador Prateleira Gaveta Geladeira Fr",
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58273060143": {
+    "id": "58273060143",
+    "ok": true,
+    "actions": [
+      "titulo->Dobradiças Reparo Haste Fone Headset Gamer Re",
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=1",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58223038799": {
+    "id": "58223038799",
+    "ok": true,
+    "actions": [
+      "titulo->Pinos Dobradiça Tampão Porta-Malas Corsa Hatc",
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=2",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58273052877": {
+    "id": "58273052877",
+    "ok": true,
+    "actions": [
+      "titulo->Botões Manípulo Giratório Universal Fogão Ven",
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=5",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58223038764": {
+    "id": "58223038764",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58273049979": {
+    "id": "58273049979",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58273052749": {
+    "id": "58273052749",
+    "ok": true,
+    "actions": [
+      "titulo->Travas Fecho Hermético para Saco de Alimentos",
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=3",
+      "gtin_sem=1"
+    ],
+    "errors": []
+  },
+  "58223038587": {
+    "id": "58223038587",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=5",
+      "gtin_sem=1"
+    ],
+    "errors": []
+  },
+  "58223038363": {
+    "id": "58223038363",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=3",
+      "gtin_sem=1",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58223038360": {
+    "id": "58223038360",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=1"
+    ],
+    "errors": []
+  },
+  "58273052442": {
+    "id": "58273052442",
+    "ok": true,
+    "actions": [
+      "titulo->ca Decorativa Vice City Beach Palmeira GTA 6 ",
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=5",
+      "gtin_sem=1",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58273052254": {
+    "id": "58273052254",
+    "ok": true,
+    "actions": [
+      "titulo->Bolas de Natal Vazadas Espiral Personalizávei",
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=5",
+      "gtin_sem=1",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58223037985": {
+    "id": "58223037985",
+    "ok": true,
+    "actions": [
+      "titulo->Suportes Porta-Guardanapos Rena e Árvore Mesa",
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=3",
+      "gtin_sem=1"
+    ],
+    "errors": []
+  },
+  "58273049305": {
+    "id": "58273049305",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=5",
+      "gtin_sem=1",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58273049164": {
+    "id": "58273049164",
+    "ok": true,
+    "actions": [
+      "titulo->Renas de Natal Geométricas Low Poly Decoração",
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=1",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58273051888": {
+    "id": "58273051888",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=1",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58223037793": {
+    "id": "58223037793",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=1",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58273049114": {
+    "id": "58273049114",
+    "ok": true,
+    "actions": [
+      "titulo->Enfeites Árvore de Natal Flocos de Neve Geomé",
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=5",
+      "gtin_sem=1",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58223029458": {
+    "id": "58223029458",
+    "ok": true,
+    "actions": [
+      "titulo->Suportes Presilha Trava do Quebra-Sol Corsa H",
+      "fotos=5",
+      "descricao=atualizada",
+      "attrs_checked=2",
+      "gtin_sem=1",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58223028772": {
+    "id": "58223028772",
+    "ok": true,
+    "actions": [
+      "titulo->Ganchos Multiuso Encosto Banco Carro Automoti",
+      "fotos=5",
+      "descricao=atualizada",
+      "attrs_checked=1",
+      "gtin_sem=1",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58222862651": {
+    "id": "58222862651",
+    "ok": true,
+    "actions": [
+      "fotos=7",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=8",
+      "gtin_sem=4",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58222859329": {
+    "id": "58222859329",
+    "ok": true,
+    "actions": [
+      "fotos=7",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=6",
+      "gtin_sem=4",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58273053247": {
+    "id": "58273053247",
+    "ok": true,
+    "actions": [
+      "titulo->Presilhas Cone Chifre Anya Forger Cosplay Spy",
+      "fotos=5",
+      "descricao=atualizada",
+      "attrs_checked=7",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58222859252": {
+    "id": "58222859252",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=6",
+      "gtin_sem=3",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58222859026": {
+    "id": "58222859026",
+    "ok": true,
+    "actions": [
+      "fotos=7",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=6",
+      "gtin_sem=4",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58222859000": {
+    "id": "58222859000",
+    "ok": true,
+    "actions": [
+      "fotos=8",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=7",
+      "gtin_sem=4",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58222858677": {
+    "id": "58222858677",
+    "ok": true,
+    "actions": [
+      "titulo->Cartões 3D Árvore de Natal Montável Lembranci",
+      "fotos=6",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=4",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58222757691": {
+    "id": "58222757691",
+    "ok": true,
+    "actions": [
+      "fotos=7",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=0",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58272891414": {
+    "id": "58272891414",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=7",
+      "gtin_sem=4",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58272891396": {
+    "id": "58272891396",
+    "ok": true,
+    "actions": [
+      "fotos=8",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=7",
+      "gtin_sem=4",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58272891325": {
+    "id": "58272891325",
+    "ok": true,
+    "actions": [
+      "fotos=7",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=5",
+      "gtin_sem=4",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58272891165": {
+    "id": "58272891165",
+    "ok": true,
+    "actions": [
+      "fotos=8",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=7",
+      "gtin_sem=4",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58272891114": {
+    "id": "58272891114",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=7",
+      "gtin_sem=4",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58272891077": {
+    "id": "58272891077",
+    "ok": true,
+    "actions": [
+      "fotos=8",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=7",
+      "gtin_sem=4",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58272890832": {
+    "id": "58272890832",
+    "ok": true,
+    "actions": [
+      "fotos=8",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=2",
+      "gtin_sem=3",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58272890756": {
+    "id": "58272890756",
+    "ok": true,
+    "actions": [
+      "fotos=8",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=5",
+      "gtin_sem=4",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58272786436": {
+    "id": "58272786436",
+    "ok": true,
+    "actions": [
+      "fotos=7",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=3",
+      "gtin_sem=0",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58272778562": {
+    "id": "58272778562",
+    "ok": true,
+    "actions": [
+      "fotos=8",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=5",
+      "gtin_sem=0",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58272777990": {
+    "id": "58272777990",
+    "ok": true,
+    "actions": [
+      "fotos=7",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=0",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58264155508": {
+    "id": "58264155508",
+    "ok": true,
+    "actions": [
+      "titulo->Ponteira Estrela de Belém Vazada para Árvore ",
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=6",
+      "gtin_sem=1",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58223028825": {
+    "id": "58223028825",
+    "ok": true,
+    "actions": [
+      "titulo->Suportes Clipe Porta Óculos e Cartões Quebra-",
+      "fotos=5",
+      "descricao=atualizada",
+      "attrs_checked=1",
+      "gtin_sem=1",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58272786095": {
+    "id": "58272786095",
+    "ok": true,
+    "actions": [
+      "titulo->Abridores e Tampas Protetoras de Lata Refrige",
+      "fotos=7",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=6",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "23795371406": {
+    "id": "23795371406",
+    "ok": true,
+    "actions": [
+      "fotos=6",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58272780850": {
+    "id": "58272780850",
+    "ok": true,
+    "actions": [
+      "titulo->Organizadores Enrolador Retrátil de Cabos Fio",
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=5",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58272786503": {
+    "id": "58272786503",
+    "ok": true,
+    "actions": [
+      "fotos=7",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=5",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58272786276": {
+    "id": "58272786276",
+    "ok": true,
+    "actions": [
+      "fotos=5",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=6",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "58272785831": {
+    "id": "58272785831",
+    "ok": true,
+    "actions": [
+      "titulo->Caixas Organizadoras Dobráveis com Tampa Mult",
+      "fotos=7",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=3",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "23195391049": {
+    "id": "23195391049",
+    "ok": true,
+    "actions": [
+      "fotos=6",
+      "modal(video):Editar Vídeo 00:00/00:14 14s Selecionado(s) Arraste para aju",
+      "video=uploaded_confirmed",
+      "descricao=atualizada",
+      "attrs_checked=3",
+      "gtin_sem=0"
+    ],
+    "errors": []
+  },
+  "23199649611": {
+    "id": "23199649611",
+    "ok": true,
+    "actions": [
+      "titulo->Boneco Árvore de Natal Articulado Gorro Papai",
+      "fotos=7",
+      "descricao=atualizada",
+      "attrs_checked=6",
+      "gtin_sem=0",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "22999560019": {
+    "id": "22999560019",
+    "ok": true,
+    "actions": [
+      "titulo->Dobradiças Reparo Haste Fone Headset Gamer Re",
+      "fotos=5",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=1"
+    ],
+    "errors": []
+  },
+  "58262209381": {
+    "id": "58262209381",
+    "ok": true,
+    "actions": [
+      "titulo->Suporte de Celular Gatinho Fofo de Mesa Apoio",
+      "fotos=6",
+      "descricao=atualizada",
+      "attrs_checked=4",
+      "gtin_sem=1"
+    ],
+    "errors": []
+  },
+  "58264222063": {
+    "id": "58264222063",
+    "ok": true,
+    "actions": [
+      "attrs_checked=5",
+      "gtin_sem=1",
+      "sob_encomenda=Nao"
+    ],
+    "errors": []
+  },
+  "58263404653": {
+    "id": "58263404653",
+    "ok": true,
+    "actions": [
+      "attrs_checked=6",
+      "gtin_sem=1"
+    ],
+    "errors": []
+  },
+  "58214154737": {
+    "id": "58214154737",
+    "ok": true,
+    "actions": [
+      "attrs_checked=6",
+      "gtin_sem=1"
+    ],
+    "errors": []
+  }
+}

@@ -1,0 +1,849 @@
+{
+  "pikachu": {
+    "imgThumbs": [],
+    "attrCount": 20,
+    "attrSample": [
+      {
+        "lbl": "*\nMarca",
+        "val": "Sem marca",
+        "hasInput": false
+      },
+      {
+        "lbl": "Material\n0/5",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "Estilo\n0/5",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "Conjunto de Pacotes",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "Dimensões do Produto (A x L x C), sem a caixa de embalagem",
+        "val": "8.0 x 7.0 x 12.0 cm",
+        "hasInput": true
+      },
+      {
+        "lbl": "",
+        "val": "8.0 x 7.0 x 12.0 cm",
+        "hasInput": true
+      },
+      {
+        "lbl": "Peso do Produto",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "Idade recomendada",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "Tipo de Garantia",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "Personagem\n0/5",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "Quantidade da embalagem",
+        "val": "",
+        "hasInput": true
+      },
+      {
+        "lbl": "",
+        "val": "",
+        "hasInput": true
+      },
+      {
+        "lbl": "",
+        "val": "Exibir mais",
+        "hasInput": false
+      }
+    ],
+    "radios": [
+      {
+        "i": 0,
+        "name": "",
+        "val": "0",
+        "checked": true,
+        "label": "Não",
+        "section": "Informações Fiscais - Opcional A Shopee oferece suporte à emissão de NF-e, caso "
+      },
+      {
+        "i": 1,
+        "name": "",
+        "val": "1",
+        "checked": false,
+        "label": "Sim",
+        "section": "Informações Fiscais - Opcional A Shopee oferece suporte à emissão de NF-e, caso "
+      },
+      {
+        "i": 2,
+        "name": "",
+        "val": "false",
+        "checked": false,
+        "label": "Não",
+        "section": "Sob encomenda Não Sim Eu preciso de dias para postar o pedido (Você pode preench"
+      },
+      {
+        "i": 3,
+        "name": "",
+        "val": "true",
+        "checked": true,
+        "label": "Sim",
+        "section": "Sob encomenda Não Sim Eu preciso de dias para postar o pedido (Você pode preench"
+      }
+    ],
+    "checkboxes": [
+      {
+        "i": 0,
+        "checked": false,
+        "label": "Imagem 3:4",
+        "parentCls": "popover-wrap field-disabled-tips long-image-checkbox-wrap"
+      },
+      {
+        "i": 1,
+        "checked": false,
+        "label": "Item sem GTIN",
+        "parentCls": "popover-wrap field-disabled-tips"
+      },
+      {
+        "i": 2,
+        "checked": false,
+        "label": "Item sem GTIN",
+        "parentCls": "popover-wrap field-disabled-tips"
+      },
+      {
+        "i": 3,
+        "checked": false,
+        "label": "Item sem GTIN",
+        "parentCls": "popover-wrap field-disabled-tips"
+      },
+      {
+        "i": 4,
+        "checked": false,
+        "label": "Item sem GTIN",
+        "parentCls": "popover-wrap field-disabled-tips"
+      },
+      {
+        "i": 5,
+        "checked": false,
+        "label": "Não mostrar isso novamente",
+        "parentCls": "eds-modal__footer with-assist"
+      }
+    ],
+    "ta": [
+      {
+        "cls": "eds-input__inner eds-input__inner--normal",
+        "len": 0,
+        "head": ""
+      },
+      {
+        "cls": "eds-input__inner eds-input__inner--normal",
+        "len": 0,
+        "head": ""
+      },
+      {
+        "cls": "eds-input__inner eds-input__inner--normal",
+        "len": 0,
+        "head": ""
+      },
+      {
+        "cls": "eds-input__inner eds-input__inner--normal",
+        "len": 0,
+        "head": ""
+      }
+    ],
+    "richDesc": [
+      {
+        "cls": "ql-editor",
+        "len": 1322,
+        "head": "✨ Boneco Pikachu Round 6 Soldado Máscara Triângulo Squid Game Crossover 3D PLA C"
+      },
+      {
+        "cls": "ql-clipboard",
+        "len": 0,
+        "head": ""
+      }
+    ],
+    "inputsCount": 65,
+    "inputsSample": [
+      {
+        "type": "file",
+        "placeholder": "",
+        "val": "",
+        "cls": "eds-upload__input"
+      },
+      {
+        "type": "checkbox",
+        "placeholder": "",
+        "val": "Imagem 3:4",
+        "cls": "eds-checkbox__input"
+      },
+      {
+        "type": "file",
+        "placeholder": "",
+        "val": "",
+        "cls": "eds-upload__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Nome da marca + Tipo de produto + Principais características (material, cor, tamanho, modelo)",
+        "val": "Boneco Pikachu Round 6 Soldado Máscara Triângulo Squid Game Crossover 3D PLA Colecionável",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Insira",
+        "val": "8.0 x 7.0 x 12.0 cm",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Insira",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "file",
+        "placeholder": "",
+        "val": "",
+        "cls": "eds-upload__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Digite ou Selecione",
+        "val": "Cor",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Inserir",
+        "val": "Branco (p/ Pintar)",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Adicionar uma explicação",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Inserir",
+        "val": "Vermelho",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Adicionar uma explicação",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Inserir",
+        "val": "Rosa",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Adicionar uma explicação",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Inserir",
+        "val": "Preto Fosco",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Adicionar uma explicação",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Inserir",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Adicionar uma explicação",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Preço",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Estoque",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "SKU da Variação",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "file",
+        "placeholder": "",
+        "val": "",
+        "cls": "eds-upload__input"
+      },
+      {
+        "type": "file",
+        "placeholder": "",
+        "val": "",
+        "cls": "eds-upload__input"
+      },
+      {
+        "type": "file",
+        "placeholder": "",
+        "val": "",
+        "cls": "eds-upload__input"
+      },
+      {
+        "type": "file",
+        "placeholder": "",
+        "val": "",
+        "cls": "eds-upload__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "46,90",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "5",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "checkbox",
+        "placeholder": "",
+        "val": "Item sem GTIN",
+        "cls": "eds-checkbox__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "46,90",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "5",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "checkbox",
+        "placeholder": "",
+        "val": "Item sem GTIN",
+        "cls": "eds-checkbox__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "46,90",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "5",
+        "cls": "eds-input__input"
+      }
+    ]
+  },
+  "cortina": {
+    "imgThumbs": [],
+    "attrCount": 38,
+    "attrSample": [
+      {
+        "lbl": "*\nMarca",
+        "val": "Sem marca",
+        "hasInput": false
+      },
+      {
+        "lbl": "Funcionalidades\n4/5",
+        "val": "resistente a ferrugem\nA prova d'água\nDurável\nRespirável",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "resistente a ferrugem\nA prova d'água\nDurável\nRespirável",
+        "hasInput": false
+      },
+      {
+        "lbl": "Estampa\n4/5",
+        "val": "liso\nqualidade premium\nsem estampa\nListrada",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "liso\nqualidade premium\nsem estampa\nListrada",
+        "hasInput": false
+      },
+      {
+        "lbl": "Tipo de Garantia",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "Largura\n0/5",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "Tipo de Gancho",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "Quantidade da embalagem",
+        "val": "100",
+        "hasInput": true
+      },
+      {
+        "lbl": "",
+        "val": "100",
+        "hasInput": true
+      },
+      {
+        "lbl": "Produto personalizado",
+        "val": "Sim",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "Sim",
+        "hasInput": false
+      },
+      {
+        "lbl": "Weave",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "Selecione",
+        "hasInput": false
+      },
+      {
+        "lbl": "Contém Bluetooth, Wi-fi e/ou Tecnologia de Radio Frequência?",
+        "val": "Não",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "Não",
+        "hasInput": false
+      },
+      {
+        "lbl": "País de Origem",
+        "val": "Brasil",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "Brasil",
+        "hasInput": false
+      },
+      {
+        "lbl": "Material\n5/5",
+        "val": "alumínio\nmetal, pastico\nPlástico\nMetal\nLinho",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "alumínio\nmetal, pastico\nPlástico\nMetal\nLinho",
+        "hasInput": false
+      },
+      {
+        "lbl": "Estilo\n5/5",
+        "val": "Modern\nClassic\nAsian\nFrench Country\nGlam",
+        "hasInput": false
+      },
+      {
+        "lbl": "",
+        "val": "Modern\nClassic\nAsian\nFrench Country\nGlam",
+        "hasInput": false
+      },
+      {
+        "lbl": "Comprimento\n0/5",
+        "val": "Selecione",
+        "hasInput": false
+      }
+    ],
+    "radios": [
+      {
+        "i": 0,
+        "name": "",
+        "val": "0",
+        "checked": false,
+        "label": "Não",
+        "section": "Informações Fiscais - Opcional A Shopee oferece suporte à emissão de NF-e, caso "
+      },
+      {
+        "i": 1,
+        "name": "",
+        "val": "1",
+        "checked": true,
+        "label": "Sim",
+        "section": "Informações Fiscais - Opcional A Shopee oferece suporte à emissão de NF-e, caso "
+      },
+      {
+        "i": 2,
+        "name": "",
+        "val": "false",
+        "checked": true,
+        "label": "Não",
+        "section": "Sob encomenda Não Sim Enviarei conforme a politica de prazo de envio dos pedidos"
+      },
+      {
+        "i": 3,
+        "name": "",
+        "val": "true",
+        "checked": false,
+        "label": "Sim",
+        "section": "Sob encomenda Não Sim Enviarei conforme a politica de prazo de envio dos pedidos"
+      }
+    ],
+    "checkboxes": [
+      {
+        "i": 0,
+        "checked": false,
+        "label": "Imagem 3:4",
+        "parentCls": "popover-wrap field-disabled-tips long-image-checkbox-wrap"
+      },
+      {
+        "i": 1,
+        "checked": true,
+        "label": "Item sem GTIN",
+        "parentCls": "popover-wrap field-disabled-tips"
+      },
+      {
+        "i": 2,
+        "checked": false,
+        "label": "",
+        "parentCls": "product-edit-form-item-content"
+      },
+      {
+        "i": 3,
+        "checked": false,
+        "label": "Não mostrar isso novamente",
+        "parentCls": "eds-modal__footer with-assist"
+      }
+    ],
+    "ta": [],
+    "richDesc": [
+      {
+        "cls": "ql-editor",
+        "len": 551,
+        "head": "Kit 2 Suportes Ponta Varão Cortina e Persiana Fixação Reforçada 3D — Impressão 3"
+      },
+      {
+        "cls": "ql-clipboard",
+        "len": 0,
+        "head": ""
+      }
+    ],
+    "inputsCount": 39,
+    "inputsSample": [
+      {
+        "type": "file",
+        "placeholder": "",
+        "val": "",
+        "cls": "eds-upload__input"
+      },
+      {
+        "type": "checkbox",
+        "placeholder": "",
+        "val": "Imagem 3:4",
+        "cls": "eds-checkbox__input"
+      },
+      {
+        "type": "file",
+        "placeholder": "",
+        "val": "",
+        "cls": "eds-upload__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Nome da marca + Tipo de produto + Principais características (material, cor, tamanho, modelo)",
+        "val": "Kit 2 Suportes Ponta Varão Cortina e Persiana Fixação Reforçada 3D",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "checkbox",
+        "placeholder": "",
+        "val": "true",
+        "cls": "eds-checkbox__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Insira",
+        "val": "100",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Insira",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Insira",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "file",
+        "placeholder": "",
+        "val": "",
+        "cls": "eds-upload__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "23,90",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "25",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": " ",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "radio",
+        "placeholder": "",
+        "val": "0",
+        "cls": "eds-radio__input"
+      },
+      {
+        "type": "radio",
+        "placeholder": "",
+        "val": "1",
+        "cls": "eds-radio__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "checkbox",
+        "placeholder": "",
+        "val": "false",
+        "cls": "eds-checkbox__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Input",
+        "val": "0,06",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Largura",
+        "val": "10",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Comprimento",
+        "val": "8",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "Altura",
+        "val": "5",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "radio",
+        "placeholder": "",
+        "val": "false",
+        "cls": "eds-radio__input"
+      },
+      {
+        "type": "radio",
+        "placeholder": "",
+        "val": "true",
+        "cls": "eds-radio__input"
+      },
+      {
+        "type": "text",
+        "placeholder": "-",
+        "val": "REP-CORTINA-SUP",
+        "cls": "eds-input__input"
+      },
+      {
+        "type": "checkbox",
+        "placeholder": "",
+        "val": "Não mostrar isso novamente",
+        "cls": "eds-checkbox__input"
+      }
+    ]
+  }
+}

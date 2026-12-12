@@ -1,0 +1,280 @@
+{
+  "bulkHtml": [
+    {
+      "cls": "detail-batch",
+      "txt": "Configurações do catálogo\n0 produto(s) selecionado(s)\nDesconto\n%OFF\nEstoque de promoção\nSem atualização\nLimite de compra\nSem atualização\nAtualizar todos\nExcluir"
+    }
+  ],
+  "inputs": [
+    {
+      "idx": 0,
+      "val": "Saldao Impacto 3D JP - Ate 25% OFF",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "34/150"
+    },
+    {
+      "idx": 1,
+      "val": "",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "%OFF"
+    },
+    {
+      "idx": 2,
+      "val": "",
+      "ph": "",
+      "cls": "eds-checkbox__input",
+      "ctx": ""
+    },
+    {
+      "idx": 3,
+      "val": "",
+      "ph": "",
+      "cls": "eds-checkbox__input",
+      "ctx": ""
+    },
+    {
+      "idx": 4,
+      "val": "24.90",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 5,
+      "val": "0",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 6,
+      "val": "",
+      "ph": "",
+      "cls": "eds-checkbox__input",
+      "ctx": ""
+    },
+    {
+      "idx": 7,
+      "val": "21.90",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 8,
+      "val": "0",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 9,
+      "val": "",
+      "ph": "",
+      "cls": "eds-checkbox__input",
+      "ctx": ""
+    },
+    {
+      "idx": 10,
+      "val": "29.90",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 11,
+      "val": "0",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 12,
+      "val": "",
+      "ph": "",
+      "cls": "eds-checkbox__input",
+      "ctx": ""
+    },
+    {
+      "idx": 13,
+      "val": "32.90",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 14,
+      "val": "0",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 15,
+      "val": "",
+      "ph": "",
+      "cls": "eds-checkbox__input",
+      "ctx": ""
+    },
+    {
+      "idx": 16,
+      "val": "29.90",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 17,
+      "val": "0",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 18,
+      "val": "",
+      "ph": "",
+      "cls": "eds-checkbox__input",
+      "ctx": ""
+    },
+    {
+      "idx": 19,
+      "val": "22.90",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 20,
+      "val": "0",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 21,
+      "val": "",
+      "ph": "",
+      "cls": "eds-checkbox__input",
+      "ctx": ""
+    },
+    {
+      "idx": 22,
+      "val": "27.90",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 23,
+      "val": "0",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 24,
+      "val": "",
+      "ph": "",
+      "cls": "eds-checkbox__input",
+      "ctx": ""
+    },
+    {
+      "idx": 25,
+      "val": "36.90",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 26,
+      "val": "0",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 27,
+      "val": "",
+      "ph": "",
+      "cls": "eds-checkbox__input",
+      "ctx": ""
+    },
+    {
+      "idx": 28,
+      "val": "26.90",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 29,
+      "val": "0",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 30,
+      "val": "",
+      "ph": "",
+      "cls": "eds-checkbox__input",
+      "ctx": ""
+    },
+    {
+      "idx": 31,
+      "val": "24.90",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 32,
+      "val": "0",
+      "ph": " ",
+      "cls": "eds-input__input",
+      "ctx": "R$ OU %OFF"
+    },
+    {
+      "idx": 33,
+      "val": "1",
+      "ph": "0",
+      "cls": "eds-input__input",
+      "ctx": "Nome do Produto Preço original Preço com Desconto Desconto Estoque Estoque de promoção Limite de com"
+    },
+    {
+      "idx": 34,
+      "val": "",
+      "ph": "Procurar ID da Consulta",
+      "cls": "shopee-react-input__input",
+      "ctx": ""
+    }
+  ],
+  "btns": [
+    "Confirmar",
+    "Configurações do catálogo",
+    "Adicionar Produtos",
+    "Atualizar todos",
+    "Excluir",
+    "Excluir",
+    "Excluir",
+    "Excluir",
+    "Excluir",
+    "Excluir",
+    "Excluir",
+    "Excluir",
+    "Excluir",
+    "Excluir",
+    "Excluir",
+    "Ir",
+    "Cancelar",
+    "Confirmar",
+    "Ver Detalhes",
+    "Voltar para a Todas as Promoções",
+    "Fechar",
+    "Copiar",
+    "Confirmar"
+  ]
+}

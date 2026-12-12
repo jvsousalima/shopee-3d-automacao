@@ -1,0 +1,1094 @@
+{
+  "processados": [
+    {
+      "url": "https://makerworld.com/pt/models/855454-drift-planter",
+      "titulo": "vaso • drift",
+      "status": "descartado",
+      "motivo": "Peso (230g) e tempo (10h) elevados: preco alvo 50% (R$ 156,90) acima do mercado Shopee para vaso 10cm.",
+      "data": "2026-11-10T15:32:46"
+    },
+    {
+      "url": "https://makerworld.com/pt/models/2470468-dark-lord-ps5-controller-throne",
+      "titulo": "SENHOR SOMBRIO – Trono para Controle de PS5",
+      "status": "descartado",
+      "motivo": "Peso (417g) e tempo (15.5h) elevados: preco alvo 50% (R$ 252,90) pouco competitivo para suporte de controle na Shopee.",
+      "data": "2026-11-10T15:32:46"
+    },
+    {
+      "url": "https://makerworld.com/pt/models/3546757-knitted-christmas-snowman-no-ams",
+      "titulo": "Boneco de Neve de Natal com Tricô Sem Ams",
+      "status": "descartado",
+      "motivo": "Avaliacoes relatando falhas/quebra no cachecol e imagem principal de IA divergente da peca real.",
+      "data": "2026-11-10T15:32:46"
+    },
+    {
+      "url": "https://makerworld.com/pt/models/1574312-design-headphone-stand-swing-quickprint",
+      "titulo": "Suporte para Fones de Ouvido Swing - Impressão Rápida",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 23795371406 (R$ 77,90, margem 50.08%, 3 variacoes de cor)",
+      "data": "2026-11-10T23:00:54"
+    },
+    {
+      "url": "https://makerworld.com/pt/models/1937074-yotei-ghost-controller-holder-ps5",
+      "titulo": "Suporte para Controle Yotei Ghost - PS5",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 22099916327 (R$ 49,90, margem 50.01%, 3 variacoes de cor)",
+      "data": "2026-11-10T23:04:42"
+    },
+    {
+      "url": "https://makerworld.com/pt/models/2644990-cat-phone-stand",
+      "titulo": "Suporte de celular de gatinho",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 23195391049 (R$ 51,90, margem 50.51%, 3 variacoes de cor)",
+      "data": "2026-11-10T23:08:33"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/geometric-soap-dish-sponge-holder-self-draining",
+      "titulo": "Geometric Soap Dish / Sponge Holder - Self-draining",
+      "status": "descartado",
+      "motivo": "Peso 106.31g e 2.45h levam preco alvo 50% para R$ 72,90 (40% min R$ 54,90), pouco competitivo para saboneteira na Shopee.",
+      "data": "2026-11-10T23:31:54"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/3dprint-uno-box",
+      "titulo": "UNO Box",
+      "status": "descartado",
+      "motivo": "Peso 94.2g e 2.63h -> R$ 69,90 (50%) e depende de logotipo UNO multicolorido (4-5 cores AMS) na tampa.",
+      "data": "2026-11-10T23:31:54"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/pistachio-serving-bowl",
+      "titulo": "Pistachio Serving Bowl",
+      "status": "descartado",
+      "motivo": "Peso 188.83g e 4.73h levam preco alvo 50% para R$ 114,90 (min 40% R$ 86,90), ticket alto para tigela unica na Shopee.",
+      "data": "2026-11-10T23:31:54"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/hotwheels-display-holder-wall-mount",
+      "titulo": "HotWheels Display / Holder / Wall mount",
+      "status": "descartado",
+      "motivo": "Peso muito elevado (689.96g, 15.16h) e perfil voltado a impressoras grandes (Ender-3 V3 Mega/K2 Plus).",
+      "data": "2026-11-10T23:31:54"
+    },
+    {
+      "url": "https://www.nexprint.com/en/models/G0512518",
+      "titulo": "The Ultimate Toothpaste Squeezer",
+      "status": "descartado",
+      "motivo": "Comentarios negativos relatam que o mecanismo trava com tubos reais ('-1 out of 10 can not recommend').",
+      "data": "2026-11-10T23:32:16"
+    },
+    {
+      "url": "https://www.nexprint.com/en/models/G4520779",
+      "titulo": "Modern Cutlery Organizer with Divider",
+      "status": "descartado",
+      "motivo": "Excede volume da Bambu Lab A1 (268.1 x 268.1 x 160 mm > 256 mm) e peso muito alto (434.96g, 13.3h).",
+      "data": "2026-11-10T23:33:41"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/cute-flexi-lizard-articulated-gecko-print-in-place",
+      "titulo": "Lagarto Flexi Fofo - Gecko Articulado",
+      "status": "descartado",
+      "motivo": "Miniatura criada por IA, perfil padrao multicolorido (2 cores) e versao monocolor muito pequena (8.3g, preco minimo R$ 24,90 pouco atrativo).",
+      "data": "2026-11-10T23:33:57"
+    },
+    {
+      "url": "https://www.nexprint.com/en/models/G6224123",
+      "titulo": "Gravity Phone Stand | Auto Clamping Holder",
+      "status": "descartado",
+      "motivo": "Modelo com 3 placas somando 143.41g e 4.4h (~R$ 94,90), alem de ja existir suporte de celular no catalogo.",
+      "data": "2026-11-10T23:35:19"
+    },
+    {
+      "url": "https://www.nexprint.com/en/models/G1220708",
+      "titulo": "MONSTER CAN COOLER / ORGANIZER",
+      "status": "descartado",
+      "motivo": "Peso e tempo excessivos (479.72g, 17.6h), inviavel para margem e preco competitivo na Shopee.",
+      "data": "2026-11-10T23:35:19"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/candy-skull",
+      "titulo": "Tigela de Caveira - Candy Skull",
+      "status": "descartado",
+      "motivo": "Peso/tempo elevados (134g-282g, 5.75h-8.8h) e exige suportes em arvore em orbitas e maxilar.",
+      "data": "2026-11-10T23:35:20"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/triskelion-planter",
+      "titulo": "Triskelion planter",
+      "status": "descartado",
+      "motivo": "Peso elevado (111.68g, ~R$ 74,90) e baixa demanda (39 views, 1 comentario), superado pelo x8Geo Planter.",
+      "data": "2026-11-10T23:36:28"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/stackable-box-modular-drawers-magnetic-clos",
+      "titulo": "Stackable Box - Modular Stackable Drawers",
+      "status": "descartado",
+      "motivo": "Peso e tempo elevados (627.4g, 12.76h) e exige imas externos 4x2mm.",
+      "data": "2026-11-10T23:37:52"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/cat-mouse-tic-tac-toe-game",
+      "titulo": "Jogo da Velha de Gato e Rato",
+      "status": "descartado",
+      "motivo": "Tempo/peso muito altos (246.83g, 14.47h, 3 mesas, 6 cores AMS).",
+      "data": "2026-11-10T23:37:52"
+    },
+    {
+      "url": "https://www.nexprint.com/en/models/G6710015",
+      "titulo": "Olaf the cute Cat Magnetic Storage",
+      "status": "descartado",
+      "motivo": "Baixissima demanda (23 views, 1 download), exige ima externo e pintura/AMS multicolorido.",
+      "data": "2026-11-10T23:37:53"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/piggy-tray-glasses-holder-multi-purpose-tray",
+      "titulo": "Bandeja Porquinho - Suporte para Oculos",
+      "status": "descartado",
+      "motivo": "Baixa demanda (2 views, 4 likes, 0 comentarios), 3 cores AMS e peso elevado (136.32g).",
+      "data": "2026-11-10T23:39:17"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/wall-mounted-glasses-rack-3d-print-model",
+      "titulo": "Wall-Mounted Glasses Rack",
+      "status": "descartado",
+      "motivo": "Baixa demanda (70 views, 22 downloads, 2 comentarios) e peca muito fina/leve (15.2g).",
+      "data": "2026-11-10T23:39:18"
+    },
+    {
+      "url": "https://www.nexprint.com/en/models/G3517093",
+      "titulo": "Flexi Eyeglass Holder - Frikarte3D",
+      "status": "descartado",
+      "motivo": "Sinais de demanda ainda baixos no Nexprint (99 views, 5 downloads, 0 comentarios).",
+      "data": "2026-11-10T23:39:18"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/cable-clips-collection-clickable",
+      "titulo": "Colecao de Presilhas de Cabo - Clicavel",
+      "status": "descartado",
+      "motivo": "Requer parafusos D=3mm para fixacao; priorizado cable-clutter-organizer 100% encaixavel.",
+      "data": "2026-11-10T23:39:18"
+    },
+    {
+      "url": "https://www.nexprint.com/en/models/G3413437",
+      "titulo": "Over-the-Sink Sponge & Scrubber Holder",
+      "status": "descartado",
+      "motivo": "Peso/tempo altos (154.19g, 3.9h, ~R$ 99,90) e baixa demanda (91 views, 5 downloads).",
+      "data": "2026-11-10T23:40:58"
+    },
+    {
+      "url": "https://www.nexprint.com/en/models/G9938812",
+      "titulo": "Kitchen Rag + Sponge Holder",
+      "status": "descartado",
+      "motivo": "Peso/tempo elevados (136.46g, 4.1h) geram preco alvo acima de R$ 90 para porta-esponja.",
+      "data": "2026-11-10T23:40:58"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/coster-holder-maize-valley",
+      "titulo": "Coster Holder Maize Valley",
+      "status": "descartado",
+      "motivo": "Baixa demanda (50 views, 13 likes) e nome de marca 'Maize Valley' gravado em relevo na peca.",
+      "data": "2026-11-10T23:41:53"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/steampunk-helicopter-kit-card",
+      "titulo": "Kit Card de Helicoptero Steampunk",
+      "status": "descartado",
+      "motivo": "Dependencia estetica de montagem/contraste bicolor (2 cores) e menor apelo comercial geral.",
+      "data": "2026-11-10T23:41:54"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/modern-ribbed-toothbrush-toothpaste-holder",
+      "titulo": "Modern Ribbed Toothbrush and Toothpaste Holder",
+      "status": "descartado",
+      "motivo": "Modelo pago (100 creditos) e sem perfil 3MF.",
+      "data": "2026-11-10T23:43:52"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/car-glasses-clip-sunglass-clip-one-piece-print",
+      "titulo": "Clipe de Oculos para Carro (Creality)",
+      "status": "descartado",
+      "motivo": "Baixa demanda (7 views, 1 comentario), sem peso especificado e aplicacao interna automotiva (calor).",
+      "data": "2026-11-10T23:43:52"
+    },
+    {
+      "url": "https://www.nexprint.com/en/models/G2851007",
+      "titulo": "Sunglasses Car Clip - VC Design",
+      "status": "descartado",
+      "motivo": "Autor especifica uso exclusivo em PETG/ABS/ASA por calor interno do carro (PLA pode deformar).",
+      "data": "2026-11-10T23:43:53"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/modern-double-toothbrush-holder",
+      "titulo": "Modern Double Toothbrush Holder",
+      "status": "descartado",
+      "motivo": "Modelo pago (100 creditos) e sem perfil 3MF.",
+      "data": "2026-11-10T23:44:40"
+    },
+    {
+      "url": "https://www.nexprint.com/en/models/C1155776",
+      "titulo": "Fluid dual-hole toothbrush holder",
+      "status": "descartado",
+      "motivo": "Baixa demanda (5 downloads, 0 comentarios), sem peso especificado no perfil e recomenda PETG.",
+      "data": "2026-11-10T23:44:40"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/tea-bag-organizer-tea-house",
+      "titulo": "Tea Bag Organizer Tea House",
+      "status": "descartado",
+      "motivo": "Conjunto completo soma mais de 321g (~9h de impressao), elevando demais o preco para porta-cha.",
+      "data": "2026-11-10T23:44:40"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/dumpling-squishy-clicker",
+      "titulo": "clique squishy de bolinho",
+      "status": "descartado",
+      "motivo": "Exige switch mecanico de teclado externo e comentarios relatam falha na impressao dos olhos.",
+      "data": "2026-11-10T23:45:36"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/retro-vinyl-player-nfc",
+      "titulo": "Tocador de Vinil Retro NFC",
+      "status": "descartado",
+      "motivo": "Peso e tempo altissimos (669.15g, 28.65h, 4 mesas) e exige tags NFC e 3 cores.",
+      "data": "2026-11-10T23:45:36"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/dual-kitchen-liquid-dispenser-sponge-holder",
+      "titulo": "Dual kitchen liquid dispenser with sponge holder",
+      "status": "descartado",
+      "motivo": "Peso/tempo altos (204.62g, 8.51h) e requer valvulas pump externas nao impressas.",
+      "data": "2026-11-10T23:45:36"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/concentric-heart-fidget-keychain",
+      "titulo": "Chaveiro Fidget de Coracao Concentrico",
+      "status": "descartado",
+      "motivo": "Todas as fotos e perfil de chaveiro dependem de argola e corrente metalica externa (ferragem nao impressa).",
+      "data": "2026-11-10T23:52:47"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/articulated-skeleton-frog",
+      "titulo": "Articulated Skeleton Frog",
+      "status": "descartado",
+      "motivo": "Costelas articuladas finas mais frageis para envio pelos Correios/transportadora; substituido pela Cobra Articulada mais robusta.",
+      "data": "2026-11-11T00:05:07"
+    },
+    {
+      "url": "https://www.nexprint.com/en/models/G1221457",
+      "titulo": "Articulated Axolotl",
+      "status": "descartado",
+      "motivo": "Reserva nao utilizada; Cobra Articulada tem maior demanda (4.7k vs 158 downloads) e maior porte visual.",
+      "data": "2026-11-11T00:05:07"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/dragon-scales-pot",
+      "titulo": "DRAGON SCALES POT",
+      "status": "descartado",
+      "motivo": "Reserva de vaso nao utilizada para evitar dois vasos no mesmo lote; priorizado x8Geo Planter + Saboneteira Autodrenante para maior variedade de nichos.",
+      "data": "2026-11-11T00:05:07"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/laptop-notebook-vertical-desk-stand",
+      "titulo": "Laptop/Notebook Vertical Desk Stand",
+      "status": "descartado",
+      "motivo": "Modelo opcionalmente usa pes/apoios em TPU macio e peso alto (121.45g -> R$ 81,90); substituido por opcoes de giro mais rapido.",
+      "data": "2026-11-11T00:05:07"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/first-sellable-3d-printed-drink-coasters",
+      "titulo": "FIRST Sellable Drink Coasters",
+      "status": "descartado",
+      "motivo": "Sinais de demanda muito baixos (86 views, 6 downloads, 0 comentarios).",
+      "data": "2026-11-11T00:05:07"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/hand-shaped-jewelry-stand-display-lotus-bowl",
+      "titulo": "Hand-Shaped Jewelry Stand/Display with Lotus Bowl",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272777990 (R$ 72,90, margem 50.3%, 3 variacoes de cor)",
+      "data": "2026-11-11T01:00:24"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/x8geo-planter",
+      "titulo": "x8Geo Planter",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272778562 (R$ 43,90, margem 50.15%, 3 variacoes de cor)",
+      "data": "2026-11-11T01:12:41"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/hexa-trio-3-compartment-organizer-pen-holder",
+      "titulo": "Hexa Trio – 3-Compartment Organizer Pen holder",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58222757691 (R$ 54,90, margem 50.05%, 3 variacoes de cor)",
+      "data": "2026-11-11T01:21:54"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/cable-clutter-organizer",
+      "titulo": "Cable Clutter Organizer",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272780850 (R$ 51,90, margem 50.4%, 3 variacoes de cor)",
+      "data": "2026-11-11T01:30:18"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/folding-box-customizable-fast",
+      "titulo": "Folding Box Customizable | Fast",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272785831 (R$ 47,90, margem 50.16%, 3 variacoes de cor)",
+      "data": "2026-11-11T01:44:21"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/soda-can-opener-lid",
+      "titulo": "Soda Can Opener & Lid",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272786095 (R$ 36,90, margem 50.29%, 3 variacoes de cor)",
+      "data": "2026-11-11T01:51:14"
+    },
+    {
+      "url": "https://www.nexprint.com/en/models/G2436201",
+      "titulo": "Fidget Star - HomeDecor",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272786276 (R$ 64,90, margem 50.44%, 3 variacoes de cor)",
+      "data": "2026-11-11T01:57:25"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/soap-dish-sponge-holder-self-draining",
+      "titulo": "Soap / Dish Sponge Holder - Self-Draining",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272786436 (R$ 45,90, margem 50.52%, 3 variacoes de cor)",
+      "data": "2026-11-11T02:03:58"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/fully-articulated-snake",
+      "titulo": "Fully Articulated Snake",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272786503 (R$ 60,90, margem 50.32%, 3 variacoes de cor)",
+      "data": "2026-11-11T02:07:24"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/65ab04786215a1578947d6d6",
+      "titulo": "NERO - Black Clover 2 Figures",
+      "status": "descartado",
+      "motivo": "0 perfis de impressao 3MF configurados e comentarios relatam falhas repetidas / partes finas inutilizaveis.",
+      "data": "2026-11-12T04:02:14"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/black-clover-demon-slayer-sword",
+      "titulo": "Black Clover Demon Slayer Sword",
+      "status": "descartado",
+      "motivo": "Autor alerta que pecas quebram facilmente na remocao de suportes (12.7g, 2.02h).",
+      "data": "2026-11-12T04:02:14"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/demon-slayer-black-clover",
+      "titulo": "Demon Slayer Black Clover",
+      "status": "descartado",
+      "motivo": "Miniatura muito pequena (0.43g no perfil 0.2mm / 19.27g em 4.57h) e exige montagem com cola epoxi.",
+      "data": "2026-11-12T04:02:14"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/metsuma-slayer-black-clover",
+      "titulo": "Metsuma Slayer Black Clover",
+      "status": "descartado",
+      "motivo": "Miniatura minuscula (2.20g - 2.39g, 42m), sem volume comercial como peca unitaria.",
+      "data": "2026-11-12T04:02:14"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/astas-demon-dweller-sword-black-clover",
+      "titulo": "Asta's Demon Dweller Sword (Black Clover)",
+      "status": "descartado",
+      "motivo": "Peso e tempo altissimos (439.48g, 19.87h, 9 mesas) e exige montagem com resina epoxi (preco > R$ 280).",
+      "data": "2026-11-12T04:02:15"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/christmas-fidget-spinner-print-in-place",
+      "titulo": "CHRISTMAS FIDGET SPINNER - PRINT IN PLACE",
+      "status": "descartado",
+      "motivo": "Tempo elevado (6.20h, 96.74g -> R$ 88,90 alvo 50%), pouco competitivo para fidget spinner na Shopee.",
+      "data": "2026-11-12T04:02:15"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/goku-kid-dragon-ball",
+      "titulo": "Goku kid - Dragon Ball",
+      "status": "descartado",
+      "motivo": "Chaveiro minusculo (6.54g), depende de argola metalica externa e comentario relata falha na impressao.",
+      "data": "2026-11-12T04:03:49"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/dummy-13-base",
+      "titulo": "dummy 13 base",
+      "status": "descartado",
+      "motivo": "Avaliacao 3.3 estrelas com multiplos relatos de cubo defeituoso no meio da impressao e falhas de suporte.",
+      "data": "2026-11-12T04:04:43"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/dummy-13-deadpool",
+      "titulo": "Dummy 13 - Deadpool",
+      "status": "descartado",
+      "motivo": "9 mesas sem peso/tempo informados no perfil e comentario relata erro ao fatiar.",
+      "data": "2026-11-12T04:04:43"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/pokemon-pikachu",
+      "titulo": "Pokemon Pikachu",
+      "status": "descartado",
+      "motivo": "Miniatura muito leve (10.63g) e pagina sem imagens de renderizacao no perfil.",
+      "data": "2026-11-12T04:05:35"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/customizable-dragon-figure",
+      "titulo": "Dragão articulado",
+      "status": "descartado",
+      "motivo": "Multiplos relatos nos comentarios de falha de impressao na cabeca/cauda por nao encostar na mesa.",
+      "data": "2026-11-12T04:05:36"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/inosuke-collapsing-katana-demon-slayer",
+      "titulo": "Inosuke Collapsing Katana (Demon Slayer)",
+      "status": "descartado",
+      "motivo": "Comentarios relatam quebra facil das laminas retrateis em PLA e recomenda cola na montagem.",
+      "data": "2026-11-12T04:05:50"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/one-piece-gum-gum-fruit",
+      "titulo": "one peace fruit du démon gum-gum",
+      "status": "descartado",
+      "motivo": "Peso e tempo altissimos (876.03g, 20.28h -> > R$ 400), inviavel na Shopee.",
+      "data": "2026-11-12T04:05:51"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/naruto-3dp",
+      "titulo": "Naruto",
+      "status": "descartado",
+      "motivo": "Peso elevado (174.51g - 250.21g, 6.93h -> R$ 120,90) para estatua unica sem pintura.",
+      "data": "2026-11-12T04:05:51"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/eevee-and-eevolutions-pokemon",
+      "titulo": "Eevee and Eevolutions Pokemon",
+      "status": "descartado",
+      "motivo": "Conjunto muito pesado (447.29g, 24h) e autor alerta risco de quebra nas partes finas do Glaceon/Jolteon.",
+      "data": "2026-11-12T04:06:27"
+    },
+    {
+      "url": "https://www.nexprint.com/en/models/G5174081",
+      "titulo": "4 Star Dragon Ball Coaster Series",
+      "status": "descartado",
+      "motivo": "Sem dados de peso e tempo no perfil Nexprint e 0 comentarios.",
+      "data": "2026-11-12T04:06:27"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/clone-trooper-dummy-13",
+      "titulo": "Clone Trooper Dummy 13",
+      "status": "descartado",
+      "motivo": "Perfil contem apenas capacetes avulsos (2.6-3.4g), nao o boneco completo.",
+      "data": "2026-11-12T04:06:27"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/cute-christmas-tree-easy-3d-printed-holiday-decor",
+      "titulo": "Árvore de Natal Fofa – Decoração Festiva",
+      "status": "descartado",
+      "motivo": "Peso/tempo elevados (180.8g-406.7g, 12.28h-33h -> > R$ 135), ja temos 4 modelos de Natal mais competitivos.",
+      "data": "2026-11-12T04:07:07"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/ant-king-beru-solo-leveling",
+      "titulo": "Ant King Beru (Solo Leveling)",
+      "status": "descartado",
+      "motivo": "Comentarios apontam fragilidade nas antenas e asas na remocao de suportes mesmo com 3 paredes.",
+      "data": "2026-11-12T04:07:07"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/dead-head-moth-articulated",
+      "titulo": "Dead head moth (artiulated)",
+      "status": "descartado",
+      "motivo": "Modelo pago (330 creditos / US$ 3.26).",
+      "data": "2026-11-12T04:07:07"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/frieren-book-holder",
+      "titulo": "Porta libros Frieren",
+      "status": "descartado",
+      "motivo": "Miniatura minuscula (1.92g, 12m) com multiplas pecas pequenas que exigem colagem.",
+      "data": "2026-11-12T04:07:08"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/solo-leveling-dagger-jinwoos-kasaka-venom-fang",
+      "titulo": "Solo Leveling Dagger Jinwoo's Kasaka Venom Fang",
+      "status": "descartado",
+      "motivo": "Peso muito baixo (11.49g) e baixa tracao (2 comentarios), superado por Igris/Beru.",
+      "data": "2026-11-12T04:07:08"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/ducky-phone-stand",
+      "titulo": "Ducky Phone Stand",
+      "status": "descartado",
+      "motivo": "Modelo pago (300 creditos / US$ 2.97).",
+      "data": "2026-11-12T04:08:00"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/flexi-shark-keychain-no-ams-30-minute-print",
+      "titulo": "Flexi Shark Keychain ~ NO AMS",
+      "status": "descartado",
+      "motivo": "Chaveiro muito leve (4.99g), depende de argola metalica e colagem de olhos em separado.",
+      "data": "2026-11-12T04:08:00"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/flexi-stitch-toys-keychain-magnet-stl-3mf",
+      "titulo": "Flexi Stitch Toys, Keychain, Magnet (STL+3MF)",
+      "status": "descartado",
+      "motivo": "Modelo pago (299 creditos) e comentarios relatam arquivo errado no download.",
+      "data": "2026-11-12T04:08:43"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/stitch-print",
+      "titulo": "Stitch",
+      "status": "descartado",
+      "motivo": "Peso e tempo elevados (313.74g, 10.05h -> ~R$ 180+), superado pelo Stitch Articulado de 51.96g.",
+      "data": "2026-11-12T04:08:43"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/satoru-gojo-jujutsu-kaisen-look-up-chibi-figure",
+      "titulo": "Satoru Gojo Jujutsu Kaisen Look Up Chibi Figure",
+      "status": "descartado",
+      "motivo": "Apenas renders coloridos IA sem foto real de impressao PLA monocolor (cota de imagem IA esgotada; substituido por Animelove Gojo Satoru com fotos reais em PLA cinza).",
+      "data": "2026-11-12T04:34:12"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/sylveon-labubu",
+      "titulo": "Sylveon labubu",
+      "status": "descartado",
+      "motivo": "Sem configuracao de impressao/peso/tempo (0 configs).",
+      "data": "2026-11-12T04:48:26"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/stitch-articulate-version",
+      "titulo": "Stitch Articulate Version",
+      "status": "descartado",
+      "motivo": "Apenas prints de fatiador na galeria sem foto real limpa sem adesivo (cota de imagem IA esgotada; substituido por Labubu 3D em alta com fotos reais).",
+      "data": "2026-11-12T04:52:12"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/christmas-decoration",
+      "titulo": "Christmas decoration",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272890756 (R$ 45.90, margem 50.46%, 4 variacoes)",
+      "data": "2026-11-12T05:07:26"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/christmas-tealight-tree-separated-parts",
+      "titulo": "Christmas Tealight Tree (Separated Parts)",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272890832 (R$ 75.90, margem 50.31%, 3 variacoes)",
+      "data": "2026-11-12T05:11:02"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/christmas-tree-card-kit",
+      "titulo": "Christmas Tree Card Kit",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58222858677 (R$ 53.90, margem 50.07%, 4 variacoes)",
+      "data": "2026-11-12T05:13:43"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/peace-christmas-tree-articulated-buddy",
+      "titulo": "Peace Christmas Tree Articulated Buddy",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58222862221 (R$ 83.90, margem 50.10%, 3 variacoes)",
+      "data": "2026-11-12T05:16:29"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/asta-battle-pose-black-clover-fan-art",
+      "titulo": "Asta battle pose Black Clover fan art",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272891077 (R$ 63.90, margem 50.09%, 4 variacoes)",
+      "data": "2026-11-12T05:20:31"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/asta-bust-black-clover",
+      "titulo": "Asta bust Black Clover",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272891114 (R$ 78.90, margem 50.01%, 4 variacoes)",
+      "data": "2026-11-12T05:22:21"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/asta-black-form-figurine-black-clover",
+      "titulo": "Asta black form figurine Black Clover",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272891165 (R$ 79.90, margem 50.23%, 4 variacoes)",
+      "data": "2026-11-12T05:24:14"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/dragon-ball-goku-shenron",
+      "titulo": "Dragon Ball Goku & Shenron",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58222859000 (R$ 85.90, margem 50.21%, 4 variacoes)",
+      "data": "2026-11-12T05:27:21"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/ultra-instinct-goku-dragon-ball-super",
+      "titulo": "Ultra Instinct Goku Dragon Ball Super",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58222859026 (R$ 58.90, margem 50.22%, 4 variacoes)",
+      "data": "2026-11-12T05:29:29"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/dragon-ball-goku-kamehameha",
+      "titulo": "Dragon Ball Goku Kamehameha",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58222862576 (R$ 37.90, margem 50.03%, 4 variacoes)",
+      "data": "2026-11-12T05:31:06"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/one-piece-heart-fruit-ope-ope",
+      "titulo": "One Piece Heart Fruit Ope Ope",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272891325 (R$ 39.90, margem 50.28%, 4 variacoes)",
+      "data": "2026-11-12T05:32:51"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/animelove-gojo-satoru",
+      "titulo": "Animelove - Gojo Satoru",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58222862651 (R$ 63.90, margem 50.21%)",
+      "data": "2026-11-12T05:35:04"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/collapsing-katana-kyojuro-rengoku-demon-slayer",
+      "titulo": "Collapsing Katana Kyojuro Rengoku Demon Slayer",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272891396 (R$ 107.90, margem 50.21%)",
+      "data": "2026-11-12T05:36:33"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/igris-character-solo-leveling",
+      "titulo": "Igris Character Solo Leveling",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272891414 (R$ 63.90, margem 50.38%)",
+      "data": "2026-11-12T05:37:56"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/dummy-13-easy",
+      "titulo": "Dummy 13 Easy",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58272891436 (R$ 49.90, margem 50.58%)",
+      "data": "2026-11-12T05:39:22"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/star-wars-stormtrooper-dummy-13",
+      "titulo": "Star Wars Stormtrooper Dummy 13",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58222859252 (R$ 50.90, margem 50.21%)",
+      "data": "2026-11-12T05:41:51"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/feminine-dummy-13",
+      "titulo": "Feminine Dummy 13",
+      "status": "publicado",
+      "motivo": "Publicado na Shopee ID 58222859329 (R$ 48.90, margem 50.24%)",
+      "data": "2026-11-12T05:46:56"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/labubu2",
+      "titulo": "Labubu2",
+      "status": "publicado",
+      "motivo": "Publicado Shopee ID 22599877522 | Tema: Hype/Viral | Preco R$ 54.90 | Margem 50.53% | 4 cores | Estoque 20",
+      "data": "2026-11-12T05:54:04"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/squid-game-pikachu-pokemon",
+      "titulo": "Squid Game Pikachu Pokemon",
+      "status": "publicado",
+      "motivo": "Publicado Shopee ID 58222862980 | Tema: Hype/Viral | Preco R$ 46.90 | Margem 50.46% | 4 cores | Estoque 20",
+      "data": "2026-11-12T05:58:01"
+    },
+    {
+      "url": "https://www.crealitycloud.com/pt-BR/model-detail/baby-articulated-dragon-flexi",
+      "titulo": "Baby Articulated Dragon Flexi",
+      "status": "publicado",
+      "motivo": "Publicado Shopee ID 23595385967 | Tema: Hype/Fidget | Preco R$ 51.90 | Margem 50.29% | 4 cores | Estoque 20",
+      "data": "2026-11-12T06:03:02"
+    },
+    {
+      "url": "https://www.thingiverse.com/thing:6530635",
+      "titulo": "Kit 2 Ganchos Multiuso Encosto Banco Carro Automotivo Porta Sacolas Mochila Bolsa 3D Reforçado",
+      "status": "publicado",
+      "motivo": "",
+      "data": "2026-11-13T21:49:27"
+    },
+    {
+      "url": "https://www.thingiverse.com/thing:4299084",
+      "titulo": "Kit 2 Suportes Clipe Porta Óculos e Cartões Quebra-Sol Automotivo Carro Antirrisco 3D",
+      "status": "publicado",
+      "motivo": "",
+      "data": "2026-11-13T21:50:52"
+    },
+    {
+      "url": "https://www.thingiverse.com/thing:3434683",
+      "titulo": "Kit 2 Suportes Presilha Trava do Quebra-Sol Corsa Hatch Maxx Sedan Montana 2002 a 2012 Reforçado 3D",
+      "status": "publicado",
+      "motivo": "Shopee ID 58223029458 | SKU AUTO-CORSA-QS2X | R,90",
+      "data": "2026-11-13T22:13:46"
+    }
+  ],
+  "produtos": [
+    {
+      "sku": "APOT-JINSHI-BUST",
+      "titulo": "Busto Miniatura Jinshi Diário de uma Apotecária Colecionável 3D",
+      "preco_venda": 42.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "APOT-MAOMAO-FIG",
+      "titulo": "Action Figure Miniatura Maomao Diário de uma Apotecária Anime 3D",
+      "preco_venda": 44.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "APOT-MAOMAO-KIT",
+      "titulo": "Kit Presilha Cabelo e Pingente Maomao Cosplay Diário Apotecária 3D",
+      "preco_venda": 29.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "BC-ESPADA-ASTA",
+      "titulo": "Mini Espada Asta Demon Slayer Matadora de Demônios Black Clover 3D",
+      "preco_venda": 36.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "BC-GRIMORIO-5F",
+      "titulo": "Grimório 5 Folhas Asta Caixa Porta-Trecos Secreta Black Clover 3D",
+      "preco_venda": 42.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "BC-KATANA-YAMI",
+      "titulo": "Katana Yami Sukehiro Demon Slasher com Bainha Black Clover 3D",
+      "preco_venda": 38.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "BC-NERO-BIRD",
+      "titulo": "Miniatura Nero Secre Pássaro Anti-Magia Black Clover Colecionável 3D",
+      "preco_venda": 29.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "GTA6-JASON-BUST",
+      "titulo": "Busto Miniatura Jason Duval GTA 6 VI Colecionável Gamer 3D",
+      "preco_venda": 44.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "GTA6-LUCIA-BUST",
+      "titulo": "Busto Miniatura Lucia Caminos GTA 6 VI Colecionável Gamer 3D",
+      "preco_venda": 44.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "GTA6-CHAVEIRO-3X",
+      "titulo": "Kit 3 Chaveiros GTA 6 VI Vice City Palmeira Neon Colecionável 3D",
+      "preco_venda": 22.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "GTA6-COASTER-4X",
+      "titulo": "Porta-Copos Kit 4 Bolachas Logo GTA 6 VI Vice City Setup Gamer 3D",
+      "preco_venda": 26.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "GTA6-MAPA-3D",
+      "titulo": "Mapa Relevo 3D Vice City Leonida GTA 6 Quadro Parede Gamer 3D",
+      "preco_venda": 46.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "GTA6-LOGO-SETUP",
+      "titulo": "Placa Decorativa Logo GTA 6 VI Vice City Neon Setup Gamer 3D",
+      "preco_venda": 34.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "GTA6-VICECITY-PL",
+      "titulo": "Placa Decorativa Vice City Beach Palmeira GTA 6 Estante Gamer 3D",
+      "preco_venda": 32.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "GTA6-PEN-HOLDER",
+      "titulo": "Organizador Porta-Canetas Logo GTA 6 VI Mesa Escritório Gamer 3D",
+      "preco_venda": 29.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "GTA6-CTRL-STAND",
+      "titulo": "Suporte Controle PS5 Xbox Tema GTA 6 VI Vice City Gamer 3D",
+      "preco_venda": 36.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "GTA6-HEADSET-STD",
+      "titulo": "Suporte Headset Fone de Ouvido Logo GTA 6 VI Mesa Gamer 3D",
+      "preco_venda": 42.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "NATAL-GUARDANAPO-4X",
+      "titulo": "Kit 4 Suportes Porta-Guardanapos Rena e Árvore Mesa Posta Natal 3D",
+      "preco_venda": 29.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "NATAL-BOLAS-6X",
+      "titulo": "Kit 6 Bolas de Natal Vazadas Espiral Personalizáveis Árvore 3D",
+      "preco_venda": 32.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "NATAL-FLOCO-6X",
+      "titulo": "Kit 6 Enfeites Árvore de Natal Flocos de Neve Geométricos 3D",
+      "preco_venda": 26.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "NATAL-BONECO-NEVE",
+      "titulo": "Boneco de Neve Articulado Natalino Enfeite Mesa e Prateleira 3D",
+      "preco_venda": 29.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "NATAL-CASINHA-LED",
+      "titulo": "Casinha Vila de Natal Iluminada Porta Vela LED Decoração 3D",
+      "preco_venda": 38.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "NATAL-RENA-3X",
+      "titulo": "Kit 3 Renas de Natal Geométricas Low Poly Decoração Mesa 3D",
+      "preco_venda": 36.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "NATAL-NOEL-SENT",
+      "titulo": "Papai Noel Sentado Pernas Articuladas Prateleira Natal 3D",
+      "preco_venda": 35.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "NATAL-ESTRELA-TOP",
+      "titulo": "Ponteira Estrela de Belém Vazada para Árvore de Natal 3D",
+      "preco_venda": 27.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "NATAL-PRESEPIO-1",
+      "titulo": "Mini Presépio de Natal Minimalista Moderno Silhueta 3D",
+      "preco_venda": 34.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "NATAL-TRENO-DOCE",
+      "titulo": "Trenó do Papai Noel Porta-Doces e Bombons Mesa Natalina 3D",
+      "preco_venda": 39.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "PROB-CABO-4X",
+      "titulo": "Kit 4 Organizadores de Cabos USB Fixador Mesa Parede 3D",
+      "preco_venda": 21.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "PROB-FECHO-4X",
+      "titulo": "Kit 4 Travas Fecho Hermético para Saco de Alimentos Cozinha 3D",
+      "preco_venda": 21.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "PROB-PASTA-ESP",
+      "titulo": "Espremedor Tubo Pasta de Dente Creme Dental Giratório 3D",
+      "preco_venda": 19.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "PROB-PILHA-ORG",
+      "titulo": "Suporte Organizador Pilhas AA e AAA Dispensador Vertical Bancada 3D",
+      "preco_venda": 26.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "PROB-CTRL-PAREDE",
+      "titulo": "Suporte Controle Remoto TV Ar-Condicionado Fixação Parede 3D",
+      "preco_venda": 22.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "REP-BOTAO-EIXOD",
+      "titulo": "Kit 2 Botões Manípulo Giratório Universal Fogão Ventilador Eixo D 3D",
+      "preco_venda": 22.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "REP-FONE-DOBRAD",
+      "titulo": "Kit 2 Dobradiças Reparo Haste Fone Headset Gamer Reforçada 3D",
+      "preco_venda": 26.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "REP-CORSA-TAMPAO",
+      "titulo": "Kit 2 Pinos Dobradiça Tampão Porta-Malas Corsa Hatch C 2002 a 2012 3D",
+      "preco_venda": 24.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "REP-CORTINA-SUP",
+      "titulo": "Kit 2 Suportes Ponta Varão Cortina e Persiana Fixação Reforçada 3D",
+      "preco_venda": 23.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "REP-GELAD-TRAVA",
+      "titulo": "Kit 2 Travas Puxador Prateleira Gaveta Geladeira Freezer Reforçada 3D",
+      "preco_venda": 24.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "SPY-ANYA-FIG",
+      "titulo": "Boneca Miniatura Anya Forger Waku Waku Spy x Family Colecionável 3D",
+      "preco_venda": 39.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "SPY-ANYA-CHIFRE",
+      "titulo": "Kit 2 Presilhas Cone Chifre Anya Forger Cosplay Spy x Family 3D",
+      "preco_venda": 24.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    },
+    {
+      "sku": "SPY-QUIMERA-FIG",
+      "titulo": "Miniatura Sr Quimera Pelúcia Anya Forger Spy x Family Decoração 3D",
+      "preco_venda": 32.9,
+      "sob_encomenda": true,
+      "dias_preparo_envio": 3,
+      "status": "publicado",
+      "data": "2026-11-13"
+    }
+  ]
+}

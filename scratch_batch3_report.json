@@ -1,0 +1,301 @@
+{
+  "deactRes": [
+    {
+      "id": "58264155508",
+      "status": "error",
+      "err": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody .eds-checkbox:visible, .eds-table__body .eds-checkbox:visible, [class*=\"product-list\"] .eds-checkbox:visible').first()\u001b[22m\n\u001b[2m    - locator resolved to <label size=\"small\" data-v-13e1454e=\"\" data-v-1c9c17a0=\"\" class=\"eds-checkbox disabled product-checkbox product-list-item__td product-checkbox-header\">…</label>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    46 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n"
+    },
+    {
+      "id": "23199649611",
+      "status": "error",
+      "err": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody .eds-checkbox:visible, .eds-table__body .eds-checkbox:visible, [class*=\"product-list\"] .eds-checkbox:visible').first()\u001b[22m\n\u001b[2m    - locator resolved to <label size=\"small\" data-v-13e1454e=\"\" data-v-1c9c17a0=\"\" class=\"eds-checkbox disabled product-checkbox product-list-item__td product-checkbox-header\">…</label>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+    },
+    {
+      "id": "22999560019",
+      "status": "error",
+      "err": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody .eds-checkbox:visible, .eds-table__body .eds-checkbox:visible, [class*=\"product-list\"] .eds-checkbox:visible').first()\u001b[22m\n\u001b[2m    - locator resolved to <label size=\"small\" data-v-13e1454e=\"\" data-v-1c9c17a0=\"\" class=\"eds-checkbox disabled product-checkbox product-list-item__td product-checkbox-header\">…</label>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+    },
+    {
+      "id": "58262209381",
+      "status": "error",
+      "err": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('tbody .eds-checkbox:visible, .eds-table__body .eds-checkbox:visible, [class*=\"product-list\"] .eds-checkbox:visible').first()\u001b[22m\n\u001b[2m    - locator resolved to <label size=\"small\" data-v-13e1454e=\"\" data-v-1c9c17a0=\"\" class=\"eds-checkbox disabled product-checkbox product-list-item__td product-checkbox-header\">…</label>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+    }
+  ],
+  "batchRes": [
+    {
+      "idx": 1,
+      "id": "58223037985",
+      "mode": "full_media",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "20.0"
+    },
+    {
+      "idx": 2,
+      "id": "58223038764",
+      "mode": "full_media",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "19.3"
+    },
+    {
+      "idx": 3,
+      "id": "58273049164",
+      "mode": "full_media",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "19.6"
+    },
+    {
+      "idx": 4,
+      "id": "58273049305",
+      "mode": "full_media",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "19.1"
+    },
+    {
+      "idx": 5,
+      "id": "58273049979",
+      "mode": "full_media",
+      "vidStatus": "kept",
+      "okUrl": "saved_in_page",
+      "sec": "19.2"
+    },
+    {
+      "idx": 6,
+      "id": "58273051888",
+      "mode": "full_media",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "19.0"
+    },
+    {
+      "idx": 7,
+      "id": "58273052254",
+      "mode": "full_media",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "19.5"
+    },
+    {
+      "idx": 8,
+      "id": "58273052749",
+      "mode": "full_media",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "18.9"
+    },
+    {
+      "idx": 9,
+      "id": "58273053247",
+      "mode": "full_media",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "19.6"
+    },
+    {
+      "idx": 10,
+      "id": "58273060143",
+      "mode": "full_media",
+      "vidStatus": "kept",
+      "okUrl": "saved_in_page",
+      "sec": "19.0"
+    },
+    {
+      "idx": 11,
+      "id": "58222859026",
+      "mode": "video_and_text",
+      "vidStatus": "no_input",
+      "okUrl": "saved_redirect",
+      "sec": "11.6"
+    },
+    {
+      "idx": 12,
+      "id": "58272785831",
+      "mode": "video_and_text",
+      "vidStatus": "no_input",
+      "okUrl": "saved_redirect",
+      "sec": "10.8"
+    },
+    {
+      "idx": 13,
+      "id": "58272891165",
+      "mode": "video_and_text",
+      "vidStatus": "no_input",
+      "okUrl": "saved_redirect",
+      "sec": "11.5"
+    },
+    {
+      "idx": 14,
+      "id": "58273056392",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "10.0"
+    },
+    {
+      "idx": 15,
+      "id": "58273052953",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "9.6"
+    },
+    {
+      "idx": 16,
+      "id": "58273052759",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_in_page",
+      "sec": "10.0"
+    },
+    {
+      "idx": 17,
+      "id": "58273060322",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "9.2"
+    },
+    {
+      "idx": 18,
+      "id": "58273056602",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "9.8"
+    },
+    {
+      "idx": 19,
+      "id": "58273060243",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "9.4"
+    },
+    {
+      "idx": 20,
+      "id": "58273056420",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "8.8"
+    },
+    {
+      "idx": 21,
+      "id": "58223038853",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "9.2"
+    },
+    {
+      "idx": 22,
+      "id": "58223038799",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "9.5"
+    },
+    {
+      "idx": 23,
+      "id": "58273052877",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_in_page",
+      "sec": "9.9"
+    },
+    {
+      "idx": 24,
+      "id": "58223038587",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "8.9"
+    },
+    {
+      "idx": 25,
+      "id": "58223038363",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "9.3"
+    },
+    {
+      "idx": 26,
+      "id": "58223038360",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "9.4"
+    },
+    {
+      "idx": 27,
+      "id": "58273052442",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "9.8"
+    },
+    {
+      "idx": 28,
+      "id": "58223037793",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "10.2"
+    },
+    {
+      "idx": 29,
+      "id": "58273049114",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "9.5"
+    },
+    {
+      "idx": 30,
+      "id": "58223029458",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "9.8"
+    },
+    {
+      "idx": 31,
+      "id": "58223028772",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "9.5"
+    },
+    {
+      "idx": 32,
+      "id": "58223028825",
+      "mode": "desc_and_checks",
+      "vidStatus": "kept",
+      "okUrl": "saved_redirect",
+      "sec": "9.4"
+    }
+  ],
+  "genRes": [
+    {
+      "id": "58264222063",
+      "saved": true,
+      "afterUrl": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time"
+    },
+    {
+      "id": "58263404653",
+      "saved": true,
+      "afterUrl": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time"
+    },
+    {
+      "id": "58214154737",
+      "saved": true,
+      "afterUrl": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time"
+    }
+  ],
+  "needText": "Home\nMeus produtos\njv_sousa_jp\nPedido\nMeus Pedidos\nEnvio em massa\nCentro de Transferência\nRetornos e Pedidos cancelados\nConfigurações de Envio\nProduto\nProdutos\n+ Novo Produto\nProduto Padronizado Shopee\nOtimizador de IA\nCentral de Marketing\nCentral de Marketing\nMelhor Oferta\nShopee Ads\nAnúncios de tráfego externo\nLive & Video\nDesconto\nOferta Relâmpago da Loja\nCupons\nCampanha\nAtendimento ao Cliente\nGestão de chat\nGerenciamento de Revisões\nFinanças\nMinha Renda\nSaldo da Carteira\nContas Bancárias\nDados\nInformações Gerenciais\nDesempenho da Conta\nLoja\nPerfil da loja\nDecoração da Loja\nConfigurações da loja\nGestão de Contestação\nMeus produtos\nFerramentas de Produto\nAções em Massa\nAdicionar Produto\nTodos\nAtivo(68)\nViolação(0)\nSob Análise da Shopee(0)\nNão publicado(7)\nTodos\nRepor (1)\nPara revisar os detalhes da Listagem (15)\nFiltrar Problemas\t\nValor Errado (0)\nImagem (10)\nFalta de informações chave (5)\nOutros (0)\nCategoria\nAplicar\nRedefinir\n15 Produtos\nProduto(s)\n\t\nValor Errado\n\t\nProblemas de imagem\n\t\nFalta de informações chave\n\t\nOutros Problemas\nAção\n\nEstátua da Familia Sagrada 3D Decorativa para Igreja e Lar\n\nSKU principal: -\nID do Item: 58214154737\n\t\n-\n\t\n-\n\t\nEnviar vídeo\n\t\n-\n\n\n\nBusto Goku ",
+  "discText": "Home\nCentral de Marketing\nDesconto\njv_sousa_jp\nPedido\nMeus Pedidos\nEnvio em massa\nCentro de Transferência\nRetornos e Pedidos cancelados\nConfigurações de Envio\nProduto\nProdutos\n+ Novo Produto\nProduto Padronizado Shopee\nOtimizador de IA\nCentral de Marketing\nCentral de Marketing\nMelhor Oferta\nShopee Ads\nAnúncios de tráfego externo\nLive & Video\nDesconto\nOferta Relâmpago da Loja\nCupons\nCampanha\nAtendimento ao Cliente\nGestão de chat\nGerenciamento de Revisões\nFinanças\nMinha Renda\nSaldo da Carteira\nContas Bancárias\nDados\nInformações Gerenciais\nDesempenho da Conta\nLoja\nPerfil da loja\nDecoração da Loja\nConfigurações da loja\nGestão de Contestação\nCriar desconto\nCrie seus próprios descontos para aumentar suas vendas e melhorar a taxa de conversão! Saiba Mais\nMinha Promoção\nCriar desconto para produto único\nCriar\nLeve Mais por Menos\nCrie descontos em combos para aumentar o seu valor médio dos seus pedidos.\nCriar\nOferta no Combo\nCrie um desconto para o produto quando comprado com outros itens.\nCriar\nTodas\nMinha Promoção\nLeve Mais por Menos\nOferta no Combo\nPerformance da promoção\n(Dados de 07/11/2026 até 14/11/2026 GMT-3)\nMais\nVendas\n\nR$0.00\n\n7 dias anteriores\n0.00\n%\n\nPedidos\n\n0\n\n7 dias anteriores\n0.00\n%\n\nUnidades Vendidas\n\n0\n\n7 dias anteriores\n0.00\n%\n\nCompradores\n\n0\n\n7 dias anteriores\n0.00\n%\n\nLista de Promoção\nSearch\nPromotion Name\nPeríodo da promoção\nBuscar\nRedefinir\nTodas\n\tTipo da promoção\tProdutos\tPeríodo\tAções\n\nExpirado\nMega Saldao 3D Natal GTA6 Anime Novembro\n\t\nMinha Promoção\n\t\n+36\n\t\n"
+}

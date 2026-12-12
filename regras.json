@@ -1,0 +1,65 @@
+{
+  "impressora": "Bambu Lab A1",
+  "volume_maximo_mm": {
+    "x": 256,
+    "y": 256,
+    "z": 256
+  },
+  "custo_filamento_por_kg_brl": 110.0,
+  "custo_energia_desgaste_por_hora_brl": 0.45,
+  "custo_embalagem_brl": 2.0,
+  "shopee": {
+    "comissao_padrao_pct": 20.0,
+    "taxa_fixa_por_item_brl": 4.5,
+    "sob_encomenda": false,
+    "dias_preparo_envio": 2,
+    "marca_padrao": "Sem marca",
+    "item_sem_gtin": true,
+    "min_imagens": 5,
+    "max_imagens": 8,
+    "tamanho_imagem_px": 1080,
+    "exigir_video": true
+  },
+  "precificacao": {
+    "margem_liquida_minima_pct": 18.0,
+    "margem_liquida_alvo_pct": 28.0,
+    "preco_minimo_venda_brl": 19.9,
+    "desconto_ancorado_pct": 25.0,
+    "arredondar_para_90": true
+  },
+  "selecao": {
+    "anuncios_por_dia": 3,
+    "filtrar_licenca": false,
+    "exigir_sinais_demanda": true,
+    "usar_todos_sites": true,
+    "fontes_modelos_3d": [
+      "https://makerworld.com/en/3d-models?orderBy=trending",
+      "https://makerworld.com/en/3d-models?orderBy=downloads",
+      "https://www.printables.com/model?o=trending",
+      "https://www.printables.com/model?o=popular",
+      "https://www.thingiverse.com/search?type=things&sort=popular",
+      "https://www.crealitycloud.com/pt-BR/model",
+      "https://www.nexprint.com/en/models",
+      "https://cults3d.com/en/3d-models/various?only_free=true",
+      "https://thangs.com/trending"
+    ],
+    "fontes_makerworld": [
+      "https://makerworld.com/en/3d-models?orderBy=trending",
+      "https://makerworld.com/en/3d-models?orderBy=downloads"
+    ],
+    "palavras_chave": [
+      "organizer",
+      "phone stand",
+      "controller stand",
+      "headphone stand",
+      "desk organizer",
+      "kitchen organizer",
+      "planter",
+      "cable holder"
+    ]
+  },
+  "planilha": {
+    "arquivo_xlsx": "planilha_modelos.xlsx",
+    "arquivo_csv": "planilha_modelos.csv"
+  }
+}

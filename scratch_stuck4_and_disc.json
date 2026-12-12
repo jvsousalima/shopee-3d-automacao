@@ -1,0 +1,73 @@
+{
+  "stuck4": [
+    {
+      "id": "58223037985",
+      "curBoxes": 9,
+      "afterUrl": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time",
+      "errs": [],
+      "toasts": [
+        "Há 2 imagem(ns) duplicada(s)",
+        "Você editou um produto com sucesso"
+      ]
+    },
+    {
+      "id": "58273052749",
+      "curBoxes": 10,
+      "afterUrl": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time",
+      "errs": [],
+      "toasts": [
+        "Você editou um produto com sucesso"
+      ]
+    },
+    {
+      "id": "58273053247",
+      "curBoxes": 10,
+      "afterUrl": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time",
+      "errs": [],
+      "toasts": [
+        "Você editou um produto com sucesso"
+      ]
+    },
+    {
+      "id": "58273060143",
+      "curBoxes": 7,
+      "afterUrl": "https://seller.shopee.com.br/portal/product/58273060143",
+      "errs": [],
+      "toasts": []
+    },
+    {
+      "id": "58273051888",
+      "curBoxes": 4,
+      "afterUrl": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time",
+      "errs": [],
+      "toasts": [
+        "Você editou um produto com sucesso"
+      ]
+    }
+  ],
+  "img5Ids": [
+    "58223037985",
+    "58273051888",
+    "58273052749",
+    "58273053247",
+    "58273060143"
+  ],
+  "discCreateDom": {
+    "inputs": [
+      {
+        "idx": 0,
+        "ph": " ",
+        "val": "",
+        "cls": "eds-input__input",
+        "ro": false,
+        "parentTxt": "0/150"
+      }
+    ]
+  },
+  "discListRows": [
+    "Todas Tipo da promoção Produtos Período Ações",
+    "Expirado Mega Saldao 3D Natal GTA6 Anime Novembro Minha Promoção +36 13/11/2026 23:30 - 14/11/2026 00:30 Detalhes Duplicar Dados",
+    "Em andamento Super Oferta 3D Novembro Minha Promoção +5 13/11/2026 22:00 - 30/11/2026 23:00 Editar Duplicar Compartilhar Mais",
+    "Expirado promoção do recomeço de uma nova era Minha Promoção 26/07/2026 01:00 - 26/07/2026 02:00 Detalhes Duplicar Dados"
+  ]
+}

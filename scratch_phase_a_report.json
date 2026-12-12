@@ -1,0 +1,122 @@
+{
+  "restored4": [
+    {
+      "id": "58264155508",
+      "title": "Estátua de Jesus 3D Decorativa para Igreja e Lar",
+      "urlAfterSave": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time",
+      "footerBtns": [
+        "No, Just Update",
+        "Update and Nominate",
+        "Próximo",
+        "Confirm",
+        "Pesquisar",
+        "Pesquisar",
+        "Carregar e vincular",
+        "Carregar e vincular",
+        "Cancelar",
+        "Apply AI",
+        "Fechar",
+        "Copiar"
+      ]
+    },
+    {
+      "id": "23199649611",
+      "title": "Boneco Robo De Ação Articulado kit completo 2 Dummy 13 + armas +base com armas variadas e base inclusa!",
+      "urlAfterSave": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time",
+      "footerBtns": [
+        "No, Just Update",
+        "Update and Nominate",
+        "Próximo",
+        "Confirm",
+        "Pesquisar",
+        "Pesquisar",
+        "Carregar e vincular",
+        "Carregar e vincular",
+        "Cancelar",
+        "Apply AI",
+        "Fechar",
+        "Copiar"
+      ]
+    },
+    {
+      "id": "22999560019",
+      "title": "Porta-Chaves de Parede One Piece Impressão 3D",
+      "urlAfterSave": "https://seller.shopee.com.br/portal/product/list/all?operationSortBy=modified_time",
+      "footerBtns": [
+        "No, Just Update",
+        "Update and Nominate",
+        "Próximo",
+        "Confirm",
+        "Pesquisar",
+        "Pesquisar",
+        "Carregar e vincular",
+        "Carregar e vincular",
+        "Cancelar",
+        "Apply AI",
+        "Fechar",
+        "Copiar"
+      ]
+    },
+    {
+      "id": "58262209381",
+      "title": "30 Taças Copa do Mundo FIFA – Impressão 3D • Decoração Futebol • Presente Criativo",
+      "urlAfterSave": "https://seller.shopee.com.br/portal/product/58262209381",
+      "footerBtns": [
+        "No, Just Update",
+        "Update and Nominate",
+        "Próximo",
+        "Confirm",
+        "Pesquisar",
+        "Pesquisar",
+        "Carregar e vincular",
+        "Carregar e vincular",
+        "Cancelar",
+        "Apply AI",
+        "Fechar",
+        "Copiar"
+      ]
+    }
+  ],
+  "unmatchedInspect": [],
+  "counts": {
+    "liveHeader": [
+      "Todos",
+      "Ativo(68)",
+      "Violação(0)",
+      "Sob Análise da Shopee(0)",
+      "Não publicado(7)",
+      "Todos",
+      "Repor (1)",
+      "Para revisar os detalhes da Listagem (15)"
+    ]
+  },
+  "deactivated": [
+    {
+      "id": "58264155508",
+      "status": "error",
+      "err": "locator.hover: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a[href*=\"/portal/product/58264155508\"]').first().locator('xpath=ancestor::tr | ancestor::div[contains(@class,\"product-item\") or contains(@class,\"list-item\")]').first().locator('button:has-text(\"Mais\"), span:has-text(\"Mais\"), .eds-dropdown').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-v-48c0fcda=\"\" class=\"eds-button eds-button--link eds-button--normal\">…</button>\u001b[22m\n\u001b[2m  - attempting hover action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    56 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying hover action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+    },
+    {
+      "id": "23199649611",
+      "status": "error",
+      "err": "locator.hover: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a[href*=\"/portal/product/23199649611\"]').first().locator('xpath=ancestor::tr | ancestor::div[contains(@class,\"product-item\") or contains(@class,\"list-item\")]').first().locator('button:has-text(\"Mais\"), span:has-text(\"Mais\"), .eds-dropdown').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-v-48c0fcda=\"\" class=\"eds-button eds-button--link eds-button--normal\">…</button>\u001b[22m\n\u001b[2m  - attempting hover action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying hover action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+    },
+    {
+      "id": "22999560019",
+      "status": "error",
+      "err": "locator.hover: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a[href*=\"/portal/product/22999560019\"]').first().locator('xpath=ancestor::tr | ancestor::div[contains(@class,\"product-item\") or contains(@class,\"list-item\")]').first().locator('button:has-text(\"Mais\"), span:has-text(\"Mais\"), .eds-dropdown').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-v-48c0fcda=\"\" class=\"eds-button eds-button--link eds-button--normal\">…</button>\u001b[22m\n\u001b[2m  - attempting hover action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying hover action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+    },
+    {
+      "id": "58262209381",
+      "status": "error",
+      "err": "locator.hover: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a[href*=\"/portal/product/58262209381\"]').first().locator('xpath=ancestor::tr | ancestor::div[contains(@class,\"product-item\") or contains(@class,\"list-item\")]').first().locator('button:has-text(\"Mais\"), span:has-text(\"Mais\"), .eds-dropdown').first()\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" data-v-48c0fcda=\"\" class=\"eds-button eds-button--link eds-button--normal\">…</button>\u001b[22m\n\u001b[2m  - attempting hover action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is not visible\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m       - element is not visible\u001b[22m\n\u001b[2m     - retrying hover action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n"
+    }
+  ],
+  "marketingUrl": "https://seller.shopee.com.br/portal/marketing",
+  "marketingLinks": [
+    {
+      "txt": "Desconto",
+      "href": "/portal/marketing/list/discount"
+    }
+  ]
+}
